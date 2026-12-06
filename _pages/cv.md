@@ -19,7 +19,7 @@ last_modified_at: 2026-12-06
 **Research area:** Theoretical and computational atomic, molecular, and optical physics  
 **Institutional email:** [d22091@students.iitmandi.ac.in](mailto:d22091@students.iitmandi.ac.in)
 
-<p class="cv-download"><a class="kp-btn" href="{{ '/files/kuldeep-prajapat-cv.pdf' | relative_url }}" download>Download CV (PDF) <span aria-hidden="true">↓</span></a></p>
+
 
 ## Research profile
 
