@@ -135,24 +135,4 @@ last_modified_at: 2026-12-06
 <p class="section-more"><a href="{{ '/cv/' | relative_url }}">View the full academic CV <span aria-hidden="true">↗</span></a> · <a href="{{ '/kuldeep-prajapat/' | relative_url }}">News and highlights <span aria-hidden="true">→</span></a></p>
 </section>
 
-
-</div>
-<p class="section-intro">Follow new research notes, articles, and website updates.</p>
-</div>
-<p>Subscribe to the site's RSS feed in your preferred feed reader to follow new articles without sharing an email address.</p>
-<p class="hero__actions"><a class="kp-btn kp-btn--rss" href="{{ '/feed.xml' | relative_url }}" type="application/rss+xml">Follow via RSS <span aria-hidden="true">↗</span></a></p>
-</section>
-
-<section class="kp-section contact-cta" id="contact" markdown="1">
-<div>
-<p class="section-kicker">07 / CONTACT</p>
-<h2>Open to research conversations</h2>
-<p>For Ph.D. or postdoctoral opportunities, research collaborations, and academic networking, please get in touch.</p>
-</div>
-<div class="cta-actions">
-<a class="kp-btn" href="mailto:d22091@students.iitmandi.ac.in">Email Kuldeep <span aria-hidden="true">↗</span></a>
-<a class="kp-text-link" href="{{ '/contact/' | relative_url }}">Contact and professional links <span aria-hidden="true">↗</span></a>
-</div>
-</section>
-
 </div>
