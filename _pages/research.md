@@ -13,6 +13,22 @@ last_modified_at: 2026-12-07
 
 <div class="kp research-page" markdown="1">
 
+<section class="research-hero" aria-labelledby="research-page-title">
+  <div class="research-hero__copy">
+    <p class="eyebrow">RESEARCH DOSSIER <span> / </span> THEORETICAL &amp; COMPUTATIONAL AMO PHYSICS</p>
+    <h1 id="research-page-title">Understanding how electrons respond, move and interact.</h1>
+    <p class="research-hero__lead">My research examines photoionization, collective electronic response and ultrafast electron dynamics in atomic clusters, fullerenes and endohedral systems.</p>
+    <p class="research-hero__detail">I combine electronic-structure and response calculations with energy- and angle-resolved photoelectron observables to investigate resonances, decay pathways and photoemission time delays.</p>
+    <div class="research-hero__actions">
+      <a class="research-action research-action--primary" href="#research-projects">Explore research areas <span aria-hidden="true">↓</span></a>
+      <a class="research-action research-action--text" href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure class="research-hero__visual">
+    <img src="{{ '/assets/images/research/Neon%20C%E2%82%86%E2%82%80%20Ultrafast%20Excitation%20Infographic.png' | relative_url }}" alt="Infographic showing ultrafast excitation of C₆₀ and measurable photoelectron signatures." loading="eager" decoding="async">
+  </figure>
+</section>
+
 <div class="research-intro">
   <span class="research-intro__label">RESEARCH SCOPE</span>
   <p>The project summaries below describe documented topics and current status from my research record. They distinguish published work from manuscripts in preparation and ongoing directions; no unpublished results are presented as established findings. For a non-specialist introduction, read <a href="{{ '/vlog/what-is-a-cluster/' | relative_url }}">What Is a Cluster?</a>.</p>
