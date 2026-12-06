@@ -13,54 +13,18 @@ last_modified_at: 2026-12-07
 
 <div class="kp research-page" markdown="1">
 
-<section class="research-hero research-hero--photo" aria-labelledby="research-page-title">
-  <div class="research-hero__copy">
-    <p class="eyebrow">THEORETICAL &amp; COMPUTATIONAL AMO PHYSICS</p>
-    <h1 id="research-page-title">How electrons respond, move and interact.</h1>
-    <p class="research-hero__lead">Photoionization, collective excitations and ultrafast dynamics in atomic clusters, fullerenes and endohedral systems.</p>
-    <div class="research-hero__actions">
-      <a class="research-action research-action--primary" href="#research-projects">Explore research areas <span aria-hidden="true">↓</span></a>
-      <a class="research-action research-action--text" href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">↗</span></a>
-    </div>
-    <p class="research-hero__affiliation">RESEARCH AT IIT MANDI <span aria-hidden="true">·</span> FIVE CONNECTED AREAS</p>
-  </div>
-  <div class="research-hero__visual research-hero__visual--molecule" aria-hidden="true">
-    <svg viewBox="0 0 480 400" role="presentation" focusable="false">
-      <defs>
-        <radialGradient id="cageGlow"><stop stop-color="#76e4d1" stop-opacity=".32"/><stop offset="1" stop-color="#76e4d1" stop-opacity="0"/></radialGradient>
-        <linearGradient id="cageLine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8fff1" stop-opacity=".8"/><stop offset="1" stop-color="#64cdbf" stop-opacity=".38"/></linearGradient>
-      </defs>
-      <circle cx="258" cy="194" r="190" fill="url(#cageGlow)"/>
-      <g fill="none" stroke="url(#cageLine)" stroke-width="1.8">
-        <path d="m257 62 83 48 22 94-64 76-94-20-54-73 25-88z"/>
-        <path d="m257 62 41 218m-94-20 136-150m22 94L175 99m165 11-126 150m148-56L237 84m-87 103 212 17"/>
-        <ellipse cx="256" cy="186" rx="139" ry="74"/><ellipse cx="256" cy="186" rx="139" ry="74" transform="rotate(60 256 186)"/><ellipse cx="256" cy="186" rx="139" ry="74" transform="rotate(-60 256 186)"/>
-      </g>
-      <g fill="#c9fff4">
-        <circle cx="257" cy="62" r="5"/><circle cx="340" cy="110" r="5"/><circle cx="362" cy="204" r="5"/><circle cx="298" cy="280" r="5"/><circle cx="204" cy="260" r="5"/><circle cx="150" cy="187" r="5"/><circle cx="175" cy="99" r="5"/>
-      </g>
-      <circle cx="256" cy="186" r="20" fill="#75e0ce" opacity=".92"/><circle cx="256" cy="186" r="39" fill="none" stroke="#9ef5e5" stroke-opacity=".55"/>
-      <g fill="#ddf7f2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2"><text x="115" y="322">C₆₀</text><text x="319" y="88">PHOTOELECTRON</text><text x="112" y="119">ULTRAFAST</text></g>
-    </svg>
-  </div>
-</section>
+<div class="research-intro">
+  <span class="research-intro__label">RESEARCH SCOPE</span>
+  <p>The project summaries below describe documented topics and current status from my research record. They distinguish published work from manuscripts in preparation and ongoing directions; no unpublished results are presented as established findings. For a non-specialist introduction, read <a href="{{ '/vlog/what-is-a-cluster/' | relative_url }}">What Is a Cluster?</a>.</p>
+</div>
 
-<section class="research-overview" aria-labelledby="research-overview-title">
-  <div class="research-overview__heading">
-    <div><p class="section-kicker">RESEARCH SCOPE</p><h2 id="research-overview-title">Five connected directions</h2></div>
-    <p>The project summaries below distinguish published work from manuscripts in preparation and ongoing directions. No unpublished results are presented as established findings.</p>
-  </div>
-  <nav class="research-index" aria-label="Research areas">
-    <a href="#cluster-photoelectron-angular-distributions"><span>01</span><strong>Sodium clusters</strong><small>Photoionization · PADs</small></a>
-    <a href="#fullerene-photoelectron-distributions"><span>02</span><strong>Fullerenes</strong><small>C₆₀ · C₂₄₀ · plasmons</small></a>
-    <a href="#plasmon-assisted-icd"><span>03</span><strong>Plasmonic ICD</strong><small>Decay · resonances</small></a>
-    <a href="#photoemission-time-delays"><span>04</span><strong>Attosecond delays</strong><small>Wigner–Smith · streaking</small></a>
-    <a href="#endohedral-fullerene-photoionization"><span>05</span><strong>Endohedral systems</strong><small>Mg@C₆₀ · Ar@C₆₀</small></a>
-  </nav>
-  <p class="research-overview__note">For a non-specialist introduction, read <a href="{{ '/vlog/what-is-a-cluster/' | relative_url }}">What Is a Cluster?</a>.</p>
-</section>
-
-
+<nav class="research-index" aria-label="Research areas">
+  <a href="#cluster-photoelectron-angular-distributions"><span>01</span> Sodium clusters</a>
+  <a href="#fullerene-photoelectron-distributions"><span>02</span> Fullerenes</a>
+  <a href="#plasmon-assisted-icd"><span>03</span> Plasmonic ICD</a>
+  <a href="#photoemission-time-delays"><span>04</span> Attosecond delays</a>
+  <a href="#endohedral-fullerene-photoionization"><span>05</span> Endohedral systems</a>
+</nav>
 
 <section class="research-projects" id="research-projects" aria-labelledby="research-projects-title">
   <div class="research-section-heading">
