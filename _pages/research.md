@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
   - /portfolio/portfolio-1/
   - /portfolio/portfolio-2/
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-07
 ---
 
 <div class="kp research-page" markdown="1">
@@ -24,8 +24,9 @@ last_modified_at: 2026-11-01
       <a class="research-action research-action--text" href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <div class="research-hero__visual" aria-label="Research themes">
-    <div class="research-orbit research-orbit--outer"></div>
+  <figure class="research-hero__visual">
+    <img src="{{ '/assets/images/research/Neon%20C%E2%82%86%E2%82%80%20Ultrafast%20Excitation%20Infographic.png' | relative_url }}" alt="Infographic showing ultrafast excitation of C₆₀ and measurable photoelectron signatures." loading="eager" decoding="async">
+  </figure>
     <div class="research-orbit research-orbit--inner"></div>
     <div class="research-core">e<sup>−</sup></div>
     <span class="research-node research-node--one">PHOTOIONIZATION</span>
