@@ -10,7 +10,7 @@ redirect_from:
   - /teaching/2014-spring-teaching-1
   - /teaching/2015-spring-teaching-1
   - /resume
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-06
 ---
 
 **Kuldeep Prajapat**
@@ -64,23 +64,20 @@ For the verified publication record and citation details, see [Google Scholar](h
 - **Photoelectron angular-distribution studies of Na₂₀ and Na₉₂ clusters**  
   Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. Manuscript in preparation.
 
-## Posters
+## Conference presentations and posters
 
-- **Attosecond Chronoscopy of Plasmon-Assisted Ionization Dynamics in Mg@C₆₀**  
-  WUFXS2026: The 2026 International Workshop on Ultra-Fast & X-Ray Science, East China Normal University, Shanghai, China. April 16–19, 2026.
-- **Angle- and Energy-Resolved Photoelectron Distribution of C₆₀ versus C₂₄₀ Fullerene**  
+- **[Poster] Attosecond Chronoscopy of Plasmon-Assisted Ionization Dynamics in Mg@C₆₀**  
+  WUFXS 2026: The 2026 International Workshop on UltraFast X-Ray Science, East China Normal University, Shanghai, China. April 16–19, 2026.
+- **[Poster] Angle- and Energy-Resolved Photoelectron Distribution of C₆₀ versus C₂₄₀ Fullerene**  
   IAMNOP-2025: International Conference on Atomic, Molecular, Nano, and Optical Physics with Applications, Jawaharlal Nehru University, New Delhi, India. December 17–19, 2025.
-- **Fano analysis of single-electron ICD resonances in plasmonic and non-plasmonic energy regions of Na₂₀@C₂₄₀**  
+- **[Poster] Fano Analysis of Single-Electron ICD Resonances in Plasmonic and Non-Plasmonic Energy Regions of Na₂₀@C₂₄₀**  
   NCAMP 2025: 24th National Conference on Atomic and Molecular Physics, IIT Dhanbad, Jharkhand, India. January 8–11, 2025.
-
-## Conference presentations
-
-- **Photoelectron angular-distribution studies of Na₂₀ and Na₉₂ clusters**  
-  9th ISAMP Topical Conference, PRL Ahmedabad, Gujarat, India. February 15–17, 2024.
-- **Wigner time delay in the spillover plasmon resonance region of Na clusters**  
-  DAMOP 2023: 54th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics, Washington, USA. June 5–9, 2023.
-- **Resonant intercluster Coulombic decay in the photoionization of Na₂₀ confined inside C₂₄₀**  
-  ICPEAC 2023: XXXIII International Conference on Photonic, Electronic and Atomic Collisions, Ontario, Canada. July 25–August 1, 2023.
+- **[Conference presentation] Photoelectron Angular-Distribution Studies of Na₂₀ and Na₉₂ Clusters**  
+  9th ISAMP Topical Conference, PRL, Ahmedabad, Gujarat, India. February 15–17, 2024.
+- **[Conference presentation] Wigner Time Delay in the Spillover Plasmon Resonance Region of Na Clusters**  
+  DAMOP 2023: 54th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics, Washington, DC, USA. June 5–9, 2023.
+- **[Conference presentation] Resonant Intercluster Coulombic Decay in the Photoionization of Na₂₀ Confined Inside C₂₄₀**  
+  ICPEAC 2023: XXXIII International Conference on Photonic, Electronic and Atomic Collisions, Ottawa, Canada. July 25–August 1, 2023.
 
 ## Teaching experience
 
@@ -100,10 +97,11 @@ For the verified publication record and citation details, see [Google Scholar](h
 
 - Qualified GATE 2022
 
-## Academic service
+## Academic activities and service
 
-- Organizing member, 67th Congress of the Indian Society of Theoretical and Applied Mechanics (ISTAM), IIT Mandi. December 14–16, 2022.
+- **Organising team member**, Quantum Peeks 2026: *A Himalayan Summit on Coherence in Light and Matter*, School of Physical Sciences, Indian Institute of Technology Mandi, Himachal Pradesh, India. November 14–18, 2026.
 - Organizing member, In-House Symposium, IIT Mandi. May 9–10, 2023.
+- Organizing member, 67th Congress of the Indian Society of Theoretical and Applied Mechanics (ISTAM), IIT Mandi. December 14–16, 2022.
 
 ## Languages
 
