@@ -27,14 +27,6 @@ last_modified_at: 2026-12-07
   <figure class="research-hero__visual">
     <img src="{{ '/assets/images/research/Neon%20C%E2%82%86%E2%82%80%20Ultrafast%20Excitation%20Infographic.png' | relative_url }}" alt="Infographic showing ultrafast excitation of C₆₀ and measurable photoelectron signatures." loading="eager" decoding="async">
   </figure>
-    <div class="research-orbit research-orbit--inner"></div>
-    <div class="research-core">e<sup>−</sup></div>
-    <span class="research-node research-node--one">PHOTOIONIZATION</span>
-    <span class="research-node research-node--two">PLASMONS</span>
-    <span class="research-node research-node--three">ICD / RICD</span>
-    <span class="research-node research-node--four">ATTOSECOND</span>
-    <p class="research-visual-caption">Electronic response · Resonant processes · Ultrafast dynamics</p>
-  </div>
 </section>
 
 <div class="research-intro">
