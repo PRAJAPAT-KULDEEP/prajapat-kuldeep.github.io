@@ -14,7 +14,7 @@ redirect_from:
 
 # Gallery
 
-A visual record of conferences, workshops, and research activities. Each photograph has its own sharing controls. LinkedIn and Facebook share the image link; use Download image when a platform requires you to upload the photograph itself. The ResearchGate option copies the caption and link for you to paste there.
+A visual record of conferences, workshops, and research activities.
 
 {% assign gallery_sections = site.data.gallery %}
 {% for section in gallery_sections %}
