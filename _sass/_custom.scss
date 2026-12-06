@@ -824,3 +824,232 @@ html[data-theme="dark"] .page__footer-follow .social-icons .site-search-footer a
   .kp .gallery-card__actions { justify-content: flex-start; }
   .kp .gallery-card__actions .gallery-share__options:not([hidden]) { width: min(100%, 20rem); }
 }
+
+
+/* ==========================================================================
+   OCEANIC RESEARCH PALETTE
+   A multi-colour scientific identity: ocean navy, teal, cyan, coral and violet.
+   ========================================================================== */
+:root {
+  --kp-page: #f1f8fa;
+  --kp-paper: #ffffff;
+  --kp-ink: #102d46;
+  --kp-muted: #536b7b;
+  --kp-rule: #d6e7eb;
+  --kp-navy: #102d46;
+  --kp-navy-soft: #176176;
+  --kp-cyan: #65d1db;
+  --kp-accent: #087e8b;
+
+  --kp-cluster: #2b78b7;
+  --kp-fullerene: #078b91;
+  --kp-endohedral: #766bb2;
+  --kp-attosecond: #c8793e;
+
+  --kp-cluster-soft: #eaf3fa;
+  --kp-fullerene-soft: #e6f5f3;
+  --kp-endohedral-soft: #f0edfa;
+  --kp-attosecond-soft: #fff2e6;
+
+  --global-bg-color: var(--kp-page);
+  --global-text-color: var(--kp-ink);
+  --global-text-color-light: var(--kp-muted);
+  --global-base-color: var(--kp-accent);
+  --global-link-color: var(--kp-accent);
+  --global-link-color-hover: #075b68;
+  --global-link-color-visited: #4774a5;
+  --global-masthead-link-color: var(--kp-ink);
+  --global-masthead-link-color-hover: var(--kp-accent);
+  --global-border-color: var(--kp-rule);
+  --global-dark-border-color: #aecbd3;
+  --global-footer-bg-color: #eaf4f6;
+}
+
+html[data-theme="dark"] {
+  --kp-page: #081c2a;
+  --kp-paper: #102d3e;
+  --kp-ink: #e7f2f5;
+  --kp-muted: #b1c6cf;
+  --kp-rule: #294958;
+  --kp-navy: #071a28;
+  --kp-navy-soft: #10465a;
+  --kp-cyan: #67d6dc;
+  --kp-accent: #69d2d9;
+
+  --kp-cluster: #70b9e8;
+  --kp-fullerene: #59ccc4;
+  --kp-endohedral: #b5a5f1;
+  --kp-attosecond: #f1b47e;
+
+  --kp-cluster-soft: #18384e;
+  --kp-fullerene-soft: #153f40;
+  --kp-endohedral-soft: #302c50;
+  --kp-attosecond-soft: #493629;
+
+  --global-bg-color: var(--kp-page);
+  --global-text-color: var(--kp-ink);
+  --global-text-color-light: var(--kp-muted);
+  --global-base-color: var(--kp-accent);
+  --global-link-color: #70d9df;
+  --global-link-color-hover: #b2f2f1;
+  --global-link-color-visited: #b1b9f4;
+  --global-masthead-link-color: var(--kp-ink);
+  --global-masthead-link-color-hover: #70d9df;
+  --global-border-color: var(--kp-rule);
+  --global-dark-border-color: #426777;
+  --global-footer-bg-color: #081c2a;
+}
+
+/* Shared shell and navigation */
+body {
+  background: var(--kp-page);
+  color: var(--kp-ink);
+}
+.masthead {
+  background: var(--kp-paper);
+  border-bottom-color: var(--kp-rule);
+}
+.greedy-nav .visible-links a:hover,
+.page__content a:hover {
+  color: var(--global-link-color-hover);
+}
+.page__footer {
+  background: var(--global-footer-bg-color);
+  border-top: 1px solid var(--kp-rule);
+}
+
+/* Oceanic hero: deep-water gradient with restrained cyan, violet and amber light. */
+.kp section.hero {
+  background:
+    radial-gradient(ellipse at 88% 18%, rgba(32, 175, 192, .25), transparent 29%),
+    radial-gradient(ellipse at 12% 100%, rgba(118, 107, 178, .18), transparent 34%),
+    linear-gradient(128deg, var(--kp-navy) 0%, #123d55 58%, var(--kp-navy-soft) 100%);
+}
+.kp .hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 83% 72%, rgba(233, 149, 84, .22), transparent 17%),
+    radial-gradient(circle at 97% 6%, rgba(118, 107, 178, .25), transparent 22%);
+}
+.kp .kp-btn,
+.cv-download .kp-btn {
+  border-color: var(--kp-accent);
+  background: linear-gradient(112deg, var(--kp-accent), #20afc0);
+  color: #ffffff;
+}
+.kp .kp-btn:hover,
+.cv-download .kp-btn:hover {
+  border-color: #075b68;
+  background: linear-gradient(112deg, #075b68, var(--kp-accent));
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* Distinct but coordinated research-area accents. */
+.kp .dossier-card:nth-child(1),
+.kp .research-card:nth-child(1) {
+  border-top-color: var(--kp-cluster);
+}
+.kp .dossier-card:nth-child(2),
+.kp .research-card:nth-child(2) {
+  border-top-color: var(--kp-fullerene);
+}
+.kp .dossier-card:nth-child(3),
+.kp .research-card:nth-child(3) {
+  border-top-color: var(--kp-endohedral);
+}
+.kp .dossier-card:nth-child(4),
+.kp .research-card:nth-child(4) {
+  border-top-color: var(--kp-attosecond);
+}
+.kp .research-card:nth-child(5) {
+  border-top-color: var(--kp-fullerene);
+}
+
+.kp .dossier-card:nth-child(1) .dossier-no,
+.kp .dossier-card:nth-child(1) a,
+.kp .research-card:nth-child(1) .project-index,
+.kp .research-card:nth-child(1) .status-label,
+.kp .research-card:nth-child(1) .project-details dt {
+  color: var(--kp-cluster);
+}
+.kp .dossier-card:nth-child(2) .dossier-no,
+.kp .dossier-card:nth-child(2) a,
+.kp .research-card:nth-child(2) .project-index,
+.kp .research-card:nth-child(2) .status-label,
+.kp .research-card:nth-child(2) .project-details dt {
+  color: var(--kp-fullerene);
+}
+.kp .dossier-card:nth-child(3) .dossier-no,
+.kp .dossier-card:nth-child(3) a,
+.kp .research-card:nth-child(3) .project-index,
+.kp .research-card:nth-child(3) .status-label,
+.kp .research-card:nth-child(3) .project-details dt {
+  color: var(--kp-endohedral);
+}
+.kp .dossier-card:nth-child(4) .dossier-no,
+.kp .dossier-card:nth-child(4) a,
+.kp .research-card:nth-child(4) .project-index,
+.kp .research-card:nth-child(4) .status-label,
+.kp .research-card:nth-child(4) .project-details dt {
+  color: var(--kp-attosecond);
+}
+.kp .research-card:nth-child(5) .project-index,
+.kp .research-card:nth-child(5) .status-label,
+.kp .research-card:nth-child(5) .project-details dt {
+  color: var(--kp-fullerene);
+}
+
+/* Publication cards use a separate, quieter accent hierarchy. */
+.kp .selected-item {
+  border-top: 2px solid var(--kp-accent);
+}
+.kp .selected-item:nth-child(1) { border-top-color: var(--kp-fullerene); }
+.kp .selected-item:nth-child(2) { border-top-color: var(--kp-cluster); }
+.kp .selected-item:nth-child(3) { border-top-color: var(--kp-attosecond); }
+.kp .selected-item:nth-child(1) .status-label { color: var(--kp-fullerene); }
+.kp .selected-item:nth-child(2) .status-label { color: var(--kp-cluster); }
+.kp .selected-item:nth-child(3) .status-label { color: var(--kp-attosecond); }
+
+/* Soft colour coding for research-interest tags; text remains high contrast. */
+.kp .interest-tags li:nth-child(4n + 1) {
+  border-color: #cbdfee;
+  background: var(--kp-cluster-soft);
+}
+.kp .interest-tags li:nth-child(4n + 2) {
+  border-color: #c4e4df;
+  background: var(--kp-fullerene-soft);
+}
+.kp .interest-tags li:nth-child(4n + 3) {
+  border-color: #d9d2ef;
+  background: var(--kp-endohedral-soft);
+}
+.kp .interest-tags li:nth-child(4n) {
+  border-color: #f0d7c0;
+  background: var(--kp-attosecond-soft);
+}
+html[data-theme="dark"] .kp .interest-tags li:nth-child(4n + 1) { border-color: #315b74; }
+html[data-theme="dark"] .kp .interest-tags li:nth-child(4n + 2) { border-color: #28605e; }
+html[data-theme="dark"] .kp .interest-tags li:nth-child(4n + 3) { border-color: #514a78; }
+html[data-theme="dark"] .kp .interest-tags li:nth-child(4n) { border-color: #755438; }
+
+/* Consistent focus indication in both colour modes. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--kp-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kp .dossier-card,
+  .kp .research-card,
+  .kp .profile-link {
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+}
