@@ -69,38 +69,81 @@ last_modified_at: 2026-12-06
 <section class="kp-section" id="featured-research" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
-<p class="section-kicker">FEATURED RESEARCH</p>
+<p class="section-kicker">CURRENT RESEARCH</p>
 ## A research dossier
 </div>
-<p class="section-intro">Selected topics from my current research directions and manuscripts in preparation.</p>
+<p class="section-intro">Three connected strands examine photoelectron emission, ultrafast timing, and plasmon-assisted decay.</p>
 </div>
 <div class="dossier-grid">
 <article class="dossier-card">
-<div class="dossier-top"><span class="dossier-no">01</span><span class="meta">ATOMIC CLUSTERS</span></div>
-<h3>Photoelectron angular distributions</h3>
-<p>Current studies of angular distributions in Na₂₀ and Na₉₂ clusters.</p>
-<a href="{{ '/research/#cluster-photoelectron-angular-distributions' | relative_url }}">Na cluster angular-distribution project <span aria-hidden="true">→</span></a>
+<div class="dossier-top"><span class="dossier-no">01</span><span class="meta">PHOTOIONIZATION</span></div>
+<h3>Photoionization and angular distributions</h3>
+<p>Energy- and angle-resolved photoionization in Na₂₀ and Na₉₂, fullerenes (C₆₀ and C₂₄₀), and endohedral systems including Mg@C₆₀, Ar@C₆₀, and Na₂₀@C₂₄₀.</p>
+<a href="{{ '/research/' | relative_url }}">Explore photoionization research <span aria-hidden="true">→</span></a>
 </article>
 <article class="dossier-card">
-<div class="dossier-top"><span class="dossier-no">02</span><span class="meta">FULLERENES</span></div>
-<h3>C₆₀ and C₂₄₀ comparison</h3>
-<p>Angle- and energy-resolved photoelectron distributions in two fullerene systems.</p>
-<a href="{{ '/research/#fullerene-photoelectron-distributions' | relative_url }}">C₆₀ and C₂₄₀ photoelectron-distribution project <span aria-hidden="true">→</span></a>
-</article>
-<article class="dossier-card">
-<div class="dossier-top"><span class="dossier-no">03</span><span class="meta">ENDOHEDRAL SYSTEMS</span></div>
-<h3>Plasmon-assisted ICD</h3>
-<p>Resonant interatomic Coulombic decay and photoelectron angular distributions in confined systems.</p>
-<a href="{{ '/research/#plasmon-assisted-icd' | relative_url }}">Plasmon-assisted ICD project <span aria-hidden="true">→</span></a>
-</article>
-<article class="dossier-card">
-<div class="dossier-top"><span class="dossier-no">04</span><span class="meta">ULTRAFAST DYNAMICS</span></div>
+<div class="dossier-top"><span class="dossier-no">02</span><span class="meta">ATTOSECOND DELAYS</span></div>
 <h3>Photoemission time delays</h3>
-<p>Attosecond timing questions in clusters, fullerenes, and endohedral systems.</p>
-<a href="{{ '/research/#photoemission-time-delays' | relative_url }}">Photoemission time-delay project <span aria-hidden="true">→</span></a>
+<p>Study Wigner–Smith/EWS and streaking delays in Na₂₀, Na₉₂, and endohedral systems, connecting scattering phases and resonant pathways to ultrafast electron emission.</p>
+<a href="{{ '/research/#photoemission-time-delays' | relative_url }}">Explore time-delay research <span aria-hidden="true">→</span></a>
+</article>
+<article class="dossier-card">
+<div class="dossier-top"><span class="dossier-no">03</span><span class="meta">PLASMONIC ICD</span></div>
+<h3>Fano analysis of plasmon-assisted ICD resonances</h3>
+<p>Analyze resonant–continuum interference in plasmon-assisted intercluster Coulombic decay, including resonance profiles and channel coupling in Na₂₀@C₂₄₀ and related endohedral systems.</p>
+<a href="{{ '/research/#plasmon-assisted-icd' | relative_url }}">Explore plasmon-assisted ICD <span aria-hidden="true">→</span></a>
 </article>
 </div>
-<p class="section-more"><a href="{{ '/research/' | relative_url }}">Explore the research page <span aria-hidden="true">↗</span></a></p>
+</section>
+
+<section class="kp-section" id="quantum-state-analysis" markdown="1">
+<div class="section-heading" markdown="1">
+<div markdown="1">
+<p class="section-kicker">QUANTUM-STATE ANALYSIS</p>
+## Density matrices and photoionization correlations
+</div>
+<p class="section-intro">A density-matrix framework for examining coherence and entanglement in photoemission.</p>
+</div>
+<div class="dossier-grid">
+<article class="dossier-card">
+<div class="dossier-top"><span class="dossier-no">04</span><span class="meta">THEORETICAL FORMULATION</span></div>
+<h3>Photoion–electron density-matrix analysis</h3>
+<p>Formulate the joint photoion–electron state and its reduced density matrices to study coherence and entanglement across ionic and photoelectron degrees of freedom.</p>
+<a href="{{ '/research/' | relative_url }}">Explore related research <span aria-hidden="true">→</span></a>
+</article>
+<article class="dossier-card">
+<div class="dossier-top"><span class="dossier-no">05</span><span class="meta">MEASUREMENT-BASED RECONSTRUCTION</span></div>
+<h3>Quantum-state tomography</h3>
+<p>Tomography is the reconstruction of a density matrix from measured observables. It is a possible extension when the research includes reconstructing the photoelectron or joint ion–electron state from measurement data.</p>
+<a href="{{ '/research/' | relative_url }}">Explore related research <span aria-hidden="true">→</span></a>
+</article>
+</div>
+</section>
+
+<section class="kp-section" id="developing-directions" markdown="1">
+<div class="section-heading" markdown="1">
+<div markdown="1">
+<p class="section-kicker">DEVELOPING DIRECTIONS</p>
+## Emerging questions
+</div>
+<p class="section-intro">Exploratory work extends the current energy-domain studies toward quantum correlations and time-resolved dynamics.</p>
+</div>
+<div class="dossier-grid">
+<article class="dossier-card">
+<div class="dossier-top"><span class="dossier-no">06</span><span class="meta">ATTOSECOND QUANTUM DYNAMICS</span></div>
+<h3>Entanglement in attosecond photoionization</h3>
+<p>Explore how resonances and laser-driven pathways shape correlations between the emitted electron and residual ion on attosecond timescales.</p>
+<a href="{{ '/research/' | relative_url }}">Explore research directions <span aria-hidden="true">→</span></a>
+</article>
+<article class="dossier-card">
+<div class="dossier-top"><span class="dossier-no">07</span><span class="meta">TIME-RESOLVED STUDIES</span></div>
+<h3>Time-resolved photoionization</h3>
+<p>Extend energy-domain calculations toward following photoelectron emission, plasmon-assisted decay, and angular distributions as they evolve in time.</p>
+<a href="{{ '/research/' | relative_url }}">Explore research directions <span aria-hidden="true">→</span></a>
+</article>
+</div>
+</section>
+
 </section>
 
 <section class="kp-section" id="selected-publications" markdown="1">
