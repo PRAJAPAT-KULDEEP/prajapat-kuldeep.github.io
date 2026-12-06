@@ -69,17 +69,17 @@ For the complete publication record, see [Google Scholar](https://scholar.google
 
 ## Conference presentations and posters
 
-- **[Poster] Attosecond Chronoscopy of Plasmon-Assisted Ionization Dynamics in Mg@C₆₀**  
+- **Attosecond Chronoscopy of Plasmon-Assisted Ionization Dynamics in Mg@C₆₀**  
   WUFXS 2026: The 2026 International Workshop on UltraFast X-Ray Science, East China Normal University, Shanghai, China. April 16–19, 2026.
-- **[Poster] Angle- and Energy-Resolved Photoelectron Distribution of C₆₀ versus C₂₄₀ Fullerene**  
+- **Angle- and Energy-Resolved Photoelectron Distribution of C₆₀ versus C₂₄₀ Fullerene**  
   IAMNOP-2025: International Conference on Atomic, Molecular, Nano, and Optical Physics with Applications, Jawaharlal Nehru University, New Delhi, India. December 17–19, 2025.
-- **[Poster] Fano Analysis of Single-Electron ICD Resonances in Plasmonic and Non-Plasmonic Energy Regions of Na₂₀@C₂₄₀**  
+- **Fano Analysis of Single-Electron ICD Resonances in Plasmonic and Non-Plasmonic Energy Regions of Na₂₀@C₂₄₀**  
   NCAMP 2025: 24th National Conference on Atomic and Molecular Physics, IIT Dhanbad, Jharkhand, India. January 8–11, 2025.
-- **[Conference presentation] Photoelectron Angular-Distribution Studies of Na₂₀ and Na₉₂ Clusters**  
+- **Photoelectron Angular-Distribution Studies of Na₂₀ and Na₉₂ Clusters**  
   9th ISAMP Topical Conference, PRL, Ahmedabad, Gujarat, India. February 15–17, 2024.
-- **[Conference presentation] Wigner Time Delay in the Spillover Plasmon Resonance Region of Na Clusters**  
+- **Wigner Time Delay in the Spillover Plasmon Resonance Region of Na Clusters**  
   DAMOP 2023: 54th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics, Washington, DC, USA. June 5–9, 2023.
-- **[Conference presentation] Resonant Intercluster Coulombic Decay in the Photoionization of Na₂₀ Confined Inside C₂₄₀**  
+- **Resonant Intercluster Coulombic Decay in the Photoionization of Na₂₀ Confined Inside C₂₄₀**  
   ICPEAC 2023: XXXIII International Conference on Photonic, Electronic and Atomic Collisions, Ottawa, Canada. July 25–August 1, 2023.
 
 ## Teaching experience
