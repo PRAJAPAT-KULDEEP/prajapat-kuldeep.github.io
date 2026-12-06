@@ -674,6 +674,31 @@ html[data-theme="dark"] .page__footer-follow .social-icons .site-search-footer a
 }
 
 /* News and highlights (homepage, _data/highlights.yml) */
+
+/* Expandable abstracts for publication and news entries */
+.publication-abstract,
+.kp .news-card__abstract { margin-top: .55rem; }
+.publication-abstract summary,
+.kp .news-card__abstract summary {
+  display: inline-block;
+  color: var(--kp-accent, #176b8a);
+  cursor: pointer;
+  font-size: .88rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.publication-abstract .abstract-text,
+.kp .news-card__abstract p {
+  margin: .65rem 0 0;
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.7;
+}
+.kp .news-card__authors,
+.kp .news-card__citation { margin-top: .45rem !important; }
+.kp .news-card__citation { color: var(--kp-ink) !important; }
+
 .kp .news-grid { display: grid; grid-template-columns: 1fr; gap: .85rem; }
 .kp .news-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--kp-rule); border-top: 2px solid var(--kp-accent); background: var(--kp-paper); }
 .kp .news-card__media { display: block; background: var(--kp-page); }
