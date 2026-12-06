@@ -1695,3 +1695,35 @@ html[data-theme="dark"] .chips li {
   .kp section.kp-section { padding-left: .8rem; padding-right: .8rem; }
   .kp .gallery-card { padding: .55rem; }
 }
+
+
+/* WUFXS 2026: fit the feature and closing frames to the actual photo,
+   rather than stretching a frame across the full grid span. */
+.kp .gallery-section--wufxs .gallery-card--feature,
+.kp .gallery-section--wufxs .gallery-card--closing {
+  width: fit-content;
+  max-width: 100%;
+  justify-self: center;
+}
+.kp .gallery-section--wufxs .gallery-card--feature .gallery-image-frame,
+.kp .gallery-section--wufxs .gallery-card--closing .gallery-image-frame {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.kp .gallery-section--wufxs .gallery-card--feature .gallery-image-frame img,
+.kp .gallery-section--wufxs .gallery-card--closing .gallery-image-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.kp .gallery-section--wufxs .gallery-card--feature .gallery-image-frame img {
+  max-height: 620px;
+}
+.kp .gallery-section--wufxs .gallery-card--closing .gallery-image-frame img {
+  max-height: 560px;
+}
