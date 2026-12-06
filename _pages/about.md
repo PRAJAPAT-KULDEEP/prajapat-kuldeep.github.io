@@ -112,7 +112,7 @@ last_modified_at: 2026-12-06
 <p class="section-intro">Published research is listed separately from manuscripts in preparation.</p>
 </div>
 <div class="selected-grid">
-<article class="selected-item"><span class="status-label">PUBLISHED · 2026</span><h3>Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀</h3><p>Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. <em>J. Phys. B: At. Mol. Opt. Phys.</em> 59 235201. <a href="https://doi.org/10.1088/1361-6455/aec33c">DOI: 10.1088/1361-6455/aec33c</a>.</p></article>
+<article class="selected-item"><span class="status-label">PUBLISHED · 2026</span><h3>Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀</h3><p>Kuldeep Prajapat, Hari R Varma, Mohamed El-Amine Madjet and Himadri S Chakraborty. <em>J. Phys. B: At. Mol. Opt. Phys.</em> 59 235201. <a href="https://doi.org/10.1088/1361-6455/aec33c">DOI: 10.1088/1361-6455/aec33c</a>.</p></article>
 <article class="selected-item"><span class="status-label">MANUSCRIPT IN PREPARATION</span><h3>Angle- and energy-resolved photoelectron distribution of C₆₀ versus C₂₄₀ fullerene</h3><p>Co-authors: Hari Varma R and Himadri Chakraborty.</p></article>
 <article class="selected-item"><span class="status-label">MANUSCRIPT IN PREPARATION</span><h3>Photoelectron angular-distribution studies of Na₂₀ and Na₉₂ clusters</h3><p>Co-authors: Hari Varma R and Himadri Chakraborty.</p></article>
 </div>
