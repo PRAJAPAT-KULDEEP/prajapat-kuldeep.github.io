@@ -1314,3 +1314,75 @@ html[data-theme="dark"] textarea {
     transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
   }
 }
+
+
+/* ==========================================================================
+   FULL-WIDTH RESPONSIVE LAYOUT
+   Use the available desktop viewport instead of the template's 1280/1160px
+   caps. Keep controlled page gutters and readable line lengths for prose.
+   ========================================================================== */
+#main {
+  width: 100%;
+  max-width: none !important;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.masthead__inner-wrap {
+  width: 100%;
+  max-width: none !important;
+  box-sizing: border-box;
+  padding-left: clamp(1rem, 2.4vw, 3rem);
+  padding-right: clamp(1rem, 2.4vw, 3rem);
+}
+
+/* Homepage and custom dossier pages now span the content viewport. */
+.kp {
+  width: 100%;
+  max-width: none !important;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 2.4vw, 3rem);
+  padding-right: clamp(1rem, 2.4vw, 3rem);
+}
+
+/* Keep the author sidebar in its existing column, but remove the large
+   reserved right-side padding that makes article pages look narrow. */
+@media (min-width: 925px) {
+  .page {
+    padding-right: 0 !important;
+  }
+}
+
+/* Archive, news, talks and publication listings should use the expanded
+   main column supplied by #main. */
+.archive {
+  max-width: none;
+}
+
+/* Make the outer page gutters proportional on very wide displays. */
+@media (min-width: 1600px) {
+  #main {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .kp {
+    padding-left: clamp(2rem, 3vw, 4rem);
+    padding-right: clamp(2rem, 3vw, 4rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .kp {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .masthead__inner-wrap {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
