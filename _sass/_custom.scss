@@ -1808,64 +1808,17 @@ html[data-theme="dark"] .kp.research-page .research-hero .eyebrow { color: #73d5
 .kp.research-page .research-action--primary:hover { background: #075d68; color: #fff; }
 .kp.research-page .research-action--text { color: var(--kp-ink); border-bottom: 1px solid var(--kp-rule); }
 .kp.research-page .research-hero__visual {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 330px;
+  display: block;
+  min-height: 0;
+  margin: 0;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--kp-accent) 30%, var(--kp-rule));
-  background: color-mix(in srgb, var(--kp-page) 75%, transparent);
+  background: var(--kp-page);
 }
-.kp.research-page .research-orbit {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  border: 1px solid color-mix(in srgb, #159da6 48%, transparent);
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-}
-.kp.research-page .research-orbit--outer { width: min(78%, 285px); aspect-ratio: 1; }
-.kp.research-page .research-orbit--inner { width: min(54%, 195px); aspect-ratio: 1; border-color: color-mix(in srgb, #a17ac5 60%, transparent); }
-.kp.research-page .research-core {
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 86px;
-  aspect-ratio: 1;
-  border: 1px solid #fff;
-  border-radius: 50%;
-  background: linear-gradient(145deg, #087e8b, #254e79);
-  box-shadow: 0 0 0 10px rgba(32, 175, 192, .10), 0 12px 38px rgba(8, 65, 82, .22);
-  color: white;
-  font-family: var(--serif);
-  font-size: 2rem;
-}
-.kp.research-page .research-node {
-  position: absolute;
-  z-index: 3;
-  padding: .38rem .55rem;
-  border: 1px solid var(--kp-rule);
-  background: var(--kp-paper);
-  color: var(--kp-ink);
-  font-size: .57rem;
-  font-weight: 750;
-  letter-spacing: .09em;
-  box-shadow: 0 4px 15px rgba(20, 45, 55, .07);
-}
-.kp.research-page .research-node--one { top: 14%; left: 8%; border-left: 3px solid #168b91; }
-.kp.research-page .research-node--two { top: 23%; right: 7%; border-left: 3px solid #a17ac5; }
-.kp.research-page .research-node--three { bottom: 24%; left: 5%; border-left: 3px solid #d28c48; }
-.kp.research-page .research-node--four { right: 7%; bottom: 13%; border-left: 3px solid #477fba; }
-.kp.research-page .research-visual-caption {
-  position: absolute;
-  right: .7rem;
-  bottom: .45rem;
-  left: .7rem;
-  margin: 0;
-  color: var(--kp-muted);
-  font-size: .62rem;
-  letter-spacing: .04em;
-  text-align: center;
+.kp.research-page .research-hero__visual img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .kp.research-page .research-intro {
   display: grid;
