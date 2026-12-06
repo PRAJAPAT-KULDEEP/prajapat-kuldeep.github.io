@@ -31,7 +31,7 @@ last_modified_at: 2026-12-06
 
 <p class="hero__support">For endohedral fullerenes, I investigate how atom–cage orbital hybridization, Coulomb-confinement resonances, collective cage response, and interchannel coupling affect subshell-resolved photoionization. Relevant observables include the angular anisotropy parameter β and Fano-resonance parameters describing resonant–continuum interference.</p>
 
-<p class="hero__actions"><a class="kp-btn" href="{{ '/research/' | relative_url }}">Explore Research <span aria-hidden="true">↗</span></a><a class="kp-text-link" href="{{ '/publications/' | relative_url }}">View Publications <span aria-hidden="true">↗</span></a><a class="kp-text-link" href="{{ '/files/kuldeep-prajapat-cv.pdf' | relative_url }}" download>Download CV <span aria-hidden="true">↓</span></a></p>
+<p class="hero__actions"><a class="kp-btn" href="{{ '/research/' | relative_url }}">Explore Research <span aria-hidden="true">↗</span></a><a class="kp-text-link" href="{{ '/publications/' | relative_url }}">View Publications <span aria-hidden="true">↗</span></a></p>
 
 <p class="hero__affiliation">Research in atomic, molecular, and optical physics · Institutional email: <a href="mailto:d22091@students.iitmandi.ac.in">d22091@students.iitmandi.ac.in</a></p>
 
