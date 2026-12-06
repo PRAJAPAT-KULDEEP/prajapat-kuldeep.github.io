@@ -2,8 +2,8 @@
 permalink: /kuldeep-prajapat/
 layout: splash
 title: "News and highlights"
-description: "News and highlights from Kuldeep Prajapat at IIT Mandi: organising Quantum Peeks 2026 and meeting Nobel laureate Prof. Anne L’Huillier at WUFXS 2026."
-last_modified_at: 2026-11-05
+description: "News and highlights from Kuldeep Prajapat at IIT Mandi, including the 2026 publication on single-electron photoexcitation ICD resonances riding with plasmons in Na20@C240."
+last_modified_at: 2026-12-06
 ---
 
 <div class="kp" markdown="1">
