@@ -16,6 +16,11 @@
 {%- if item.text -%}<p>{{ item.text | escape }}</p>{%- endif -%}
 {%- if item.abstract -%}<details class="news-card__abstract"><summary>Read abstract</summary><p>{{ item.abstract | escape }}</p></details>{%- endif -%}
 {%- if item.link -%}<a class="news-card__link" href="{{ news_href }}">{{ item.link_label | default: "Read more" | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+{%- if item.secondary_link -%}
+  {%- assign secondary_href = item.secondary_link -%}
+  {%- unless secondary_href contains '://' -%}{%- assign secondary_href = secondary_href | relative_url -%}{%- endunless -%}
+  <a class="news-card__link" href="{{ secondary_href }}">{{ item.secondary_link_label | default: "More information" | escape }} <span aria-hidden="true">→</span></a>
+{%- endif -%}
 </div>
 </article>
 {%- endfor -%}
