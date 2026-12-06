@@ -135,11 +135,7 @@ last_modified_at: 2026-12-06
 <p class="section-more"><a href="{{ '/cv/' | relative_url }}">View the full academic CV <span aria-hidden="true">↗</span></a> · <a href="{{ '/kuldeep-prajapat/' | relative_url }}">News and highlights <span aria-hidden="true">→</span></a></p>
 </section>
 
-<section class="kp-section follow-cta" id="follow-updates" markdown="1">
-<div class="section-heading" markdown="1">
-<div markdown="1">
-<p class="section-kicker">06 / FOLLOW UPDATES</p>
-## New articles, in your inbox or feed
+
 </div>
 <p class="section-intro">Follow new research notes, articles, and website updates.</p>
 </div>
