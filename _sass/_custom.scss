@@ -1523,3 +1523,175 @@ html[data-theme="dark"] .chips li {
   .masthead__inner-wrap { padding-left: .75rem; padding-right: .75rem; }
   #main { padding-left: .75rem !important; padding-right: .75rem !important; }
 }
+
+
+/* ==========================================================================
+   SITE-WIDE LAYOUT REFINEMENT
+   Inner content spacing, fixed masthead, responsive brand/navigation alignment,
+   and justified body copy for splash, archive, and single-page layouts.
+   ========================================================================== */
+
+/* The masthead is fixed in the theme and the navigation script reserves its height. */
+.masthead {
+  position: fixed !important;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--kp-paper);
+}
+.masthead__inner-wrap {
+  width: 100%;
+  max-width: none !important;
+  box-sizing: border-box;
+  padding: .55rem clamp(1rem, 2vw, 2rem);
+}
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(.75rem, 1.5vw, 1.5rem);
+  width: 100%;
+  min-width: 0;
+}
+.masthead__brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  margin: 0;
+  color: var(--kp-ink);
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.masthead__brand:hover,
+.masthead__brand:focus-visible {
+  color: var(--kp-link);
+  text-decoration: none;
+}
+.greedy-nav {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: flex-end;
+  width: auto;
+  min-width: 0;
+  margin-left: auto;
+  background: transparent;
+}
+.greedy-nav .visible-links {
+  display: flex !important;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  width: max-content;
+  margin: 0 0 0 auto;
+  padding: 0;
+  white-space: nowrap;
+}
+.greedy-nav .visible-links > li {
+  display: block;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.greedy-nav .visible-links a {
+  margin: 0 clamp(.38rem, .65vw, .72rem);
+  padding: .55rem 0;
+  white-space: nowrap;
+}
+.greedy-nav .visible-links > li:last-child a {
+  margin-right: 0;
+}
+.greedy-nav .hidden-links {
+  z-index: 1100;
+}
+.greedy-nav button {
+  flex: 0 0 auto;
+  color: var(--kp-ink);
+}
+
+/* Give the content a modest inset inside each page surface, without narrowing it. */
+.kp {
+  box-sizing: border-box;
+  padding-left: clamp(.75rem, 1vw, 1.25rem);
+  padding-right: clamp(.75rem, 1vw, 1.25rem);
+}
+.kp section.kp-section {
+  padding-left: clamp(.85rem, 1.2vw, 1.45rem);
+  padding-right: clamp(.85rem, 1.2vw, 1.45rem);
+}
+
+/* CV and publication archive pages share a padded reading surface. */
+#main > .archive {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(1rem, 1.35vw, 1.5rem);
+  border: 1px solid var(--kp-rule);
+  background: var(--kp-paper);
+}
+#main > .archive > .page__title {
+  margin: 0 0 1.2rem;
+}
+
+/* Standard article pages use the same inset as the CV and archive pages. */
+#main > article.page {
+  box-sizing: border-box;
+  min-width: 0;
+  border: 1px solid var(--kp-rule);
+  background: var(--kp-paper);
+}
+#main > article.page > .page__inner-wrap {
+  box-sizing: border-box;
+  padding: clamp(1rem, 1.35vw, 1.5rem);
+}
+
+/* Gallery photographs now sit inside a lightly defined card with breathing room. */
+.kp .gallery-card {
+  box-sizing: border-box;
+  padding: .7rem;
+  border: 1px solid var(--kp-rule);
+  background: var(--kp-paper);
+}
+.kp .gallery-card__actions {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Justify paragraphs and substantive list/definition text across all page types.
+   Metadata, labels, and compact UI text retain their intended alignment. */
+#main .page__content p:not(.meta):not(.page__meta):not(.page__date):not(.section-kicker):not(.strip-label):not(.visual-label):not(.eyebrow):not(.page-eyebrow):not(.gallery-share__status),
+#main .archive p:not(.meta):not(.page__meta):not(.page__date):not(.section-kicker):not(.strip-label):not(.visual-label):not(.eyebrow):not(.page-eyebrow),
+#main .kp p:not(.meta):not(.page__meta):not(.page__date):not(.section-kicker):not(.strip-label):not(.visual-label):not(.eyebrow):not(.page-eyebrow):not(.gallery-share__status),
+#main .page__content li,
+#main .archive li,
+#main .kp li,
+#main .page__content dd,
+#main .archive dd,
+#main .kp dd {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  text-indent: 0;
+}
+
+/* Preserve the established page margins on narrower screens. */
+@media (max-width: 900px) {
+  .masthead__menu { gap: .6rem; }
+  .masthead__brand { font-size: 1.08rem; }
+  .greedy-nav .visible-links a { margin-left: .38rem; margin-right: .38rem; }
+}
+@media (max-width: 720px) {
+  .masthead__inner-wrap { padding-left: .85rem; padding-right: .85rem; }
+  .masthead__menu { gap: .45rem; }
+  .masthead__brand { font-size: 1.02rem; }
+  #main > .archive { padding: .9rem; }
+  #main > article.page > .page__inner-wrap { padding: .9rem; }
+  .kp { padding-left: .75rem; padding-right: .75rem; }
+  .kp section.kp-section { padding-left: .8rem; padding-right: .8rem; }
+  .kp .gallery-card { padding: .55rem; }
+}
