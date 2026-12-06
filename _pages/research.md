@@ -11,14 +11,52 @@ redirect_from:
 last_modified_at: 2026-11-01
 ---
 
-<div class="kp" markdown="1">
+<div class="kp research-page" markdown="1">
 
-<p class="eyebrow page-eyebrow">RESEARCH DOSSIER / THEORETICAL AND COMPUTATIONAL AMO PHYSICS</p>
+<section class="research-hero" aria-labelledby="research-page-title">
+  <div class="research-hero__copy">
+    <p class="eyebrow">RESEARCH DOSSIER <span> / </span> THEORETICAL &amp; COMPUTATIONAL AMO PHYSICS</p>
+    <h1 id="research-page-title">Understanding how electrons respond, move and interact.</h1>
+    <p class="research-hero__lead">My research examines photoionization, collective electronic response and ultrafast electron dynamics in atomic clusters, fullerenes and endohedral systems.</p>
+    <p class="research-hero__detail">I combine electronic-structure and response calculations with energy- and angle-resolved photoelectron observables to investigate resonances, decay pathways and photoemission time delays.</p>
+    <div class="research-hero__actions">
+      <a class="research-action research-action--primary" href="#research-projects">Explore research areas <span aria-hidden="true">↓</span></a>
+      <a class="research-action research-action--text" href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="research-hero__visual" aria-label="Research themes">
+    <div class="research-orbit research-orbit--outer"></div>
+    <div class="research-orbit research-orbit--inner"></div>
+    <div class="research-core">e<sup>−</sup></div>
+    <span class="research-node research-node--one">PHOTOIONIZATION</span>
+    <span class="research-node research-node--two">PLASMONS</span>
+    <span class="research-node research-node--three">ICD / RICD</span>
+    <span class="research-node research-node--four">ATTOSECOND</span>
+    <p class="research-visual-caption">Electronic response · Resonant processes · Ultrafast dynamics</p>
+  </div>
+</section>
 
-# Research
+<div class="research-intro">
+  <span class="research-intro__label">RESEARCH SCOPE</span>
+  <p>The project summaries below describe documented topics and current status from my research record. They distinguish published work from manuscripts in preparation and ongoing directions; no unpublished results are presented as established findings. For a non-specialist introduction, read <a href="{{ '/vlog/what-is-a-cluster/' | relative_url }}">What Is a Cluster?</a>.</p>
+</div>
 
-My work and current research directions concern electronic response, photoionization, and ultrafast dynamics in atomic clusters, fullerenes, and endohedral systems. The project notes below summarize documented topics and status from my CV. They do not state unreported findings. For a non-specialist introduction to the field, read [What Is a Cluster?]({{ '/vlog/what-is-a-cluster/' | relative_url }}). Selected background references are linked in that explainer; the [publications page]({{ '/publications/' | relative_url }}) distinguishes published work from manuscripts in preparation and conference contributions.
+<nav class="research-index" aria-label="Research areas">
+  <a href="#cluster-photoelectron-angular-distributions"><span>01</span> Sodium clusters</a>
+  <a href="#fullerene-photoelectron-distributions"><span>02</span> Fullerenes</a>
+  <a href="#plasmon-assisted-icd"><span>03</span> Plasmonic ICD</a>
+  <a href="#photoemission-time-delays"><span>04</span> Attosecond delays</a>
+  <a href="#endohedral-fullerene-photoionization"><span>05</span> Endohedral systems</a>
+</nav>
 
+<section class="research-projects" id="research-projects" aria-labelledby="research-projects-title">
+  <div class="research-section-heading">
+    <div>
+      <p class="section-kicker">CURRENT AND DEVELOPING WORK</p>
+      <h2 id="research-projects-title">Research areas</h2>
+    </div>
+    <p>Five connected directions spanning cluster photoionization, collective excitations, intercluster decay and ultrafast electron emission.</p>
+  </div>
 <div class="research-grid">
 
 <article class="research-card" id="cluster-photoelectron-angular-distributions">
@@ -78,10 +116,11 @@ My work and current research directions concern electronic response, photoioniza
 </article>
 
 </div>
+</section>
 
 <section class="research-methods" aria-labelledby="methods-title">
+<div class="research-section-heading"><div><p class="section-kicker">TOOLS AND QUANTITIES</p><h2 id="methods-title">Methods &amp; observables</h2></div><p>Computational approaches and measurable quantities used to connect electronic structure with photoelectron emission.</p></div>
 <p class="section-kicker">METHODS AND OBSERVABLES</p>
-<h2 id="methods-title">Connecting electronic response with emission</h2>
 <ul class="interest-tags" aria-label="Research methods">
 <li>DFT and LR-TDDFT</li><li>Photoionization cross sections and DCSs</li><li>Energy- and angle-resolved photoelectron distributions</li><li>Photoelectron angular distributions (PADs)</li><li>Dipole anisotropy parameter β</li><li>Giant plasmon resonance (GPR) and higher-energy plasmon response</li><li>Fano resonances and line-shape analysis</li><li>Coulomb-confinement resonances</li><li>Atom–cage orbital hybridization and interchannel coupling</li><li>Interatomic/intercluster Coulombic decay (ICD/RICD)</li><li>Wigner–Smith/EWS time delays</li><li>Attosecond streaking time delays</li><li>Classical-trajectory Monte Carlo (CTMC)</li>
 </ul>
