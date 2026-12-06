@@ -1,4 +1,10 @@
 # News and highlights shown on the News page (/kuldeep-prajapat/, the "Home" menu item), newest first.
+- date: "30 November 2026"
+  label: "Published · Journal of Physics B"
+  title: "Single-electron photoexcitation ICD resonances riding with plasmons in Na20@C240"
+  text: "Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. Kuldeep Prajapat et al 2026 J. Phys. B: At. Mol. Opt. Phys. 59 235201. We present intercluster Coulombic decay (ICD) resonances in photoionization cross sections of Na20 subshells induced by single-electron excitations in C240 in the Na20@C240 endohedral composite. A method based on the linear-response density functional theory is employed for the numerical calculation. A broad interchannel coupling framework is introduced for important insights of the underlying processes, which include effects of (i) degenerate, coherent plasmonic ICD that augments the decay continuum and (ii) coherent admixture with Auger processes occurring at local sites. A detailed Fano profile-fitting of the resonances near plasmons uncovers effects of resonant interference, continuum–continuum coupling, and resonance life-time and asymmetry. Weighted-averaging schemes are compared to analyze asymmetry trends. Important differences between the Fano resonant character at two plasmonic ICD zones are unraveled."
+  link: "https://doi.org/10.1088/1361-6455/aec33c"
+  link_label: "Read the published article"
 # Fields:
 #   date        shown exactly as written, e.g. "April 2026"
 #   label       short tag shown next to the date, e.g. "WUFXS 2026 · Shanghai"
