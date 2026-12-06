@@ -2,7 +2,7 @@
 permalink: /
 layout: splash
 title: "Kuldeep Prajapat | Theoretical AMO and Cluster Physics, IIT Mandi"
-description: "Kuldeep Prajapat at IIT Mandi researches cluster photoionization, C60/C240 fullerenes, plasmon resonances, ICD/RICD, and attosecond time delays."
+description: "Kuldeep Prajapat at IIT Mandi researches cluster photoionization, C60/C240 fullerenes, plasmon resonances, ICD/RICD, and attosecond time delays. Author of a 2026 Journal of Physics B article on single-electron photoexcitation ICD resonances in Na20@C240."
 redirect_from:
   - /about/
   - /archive-layout-with-content/
@@ -13,7 +13,7 @@ redirect_from:
   - /nmp/
   - /nmp.html
   - /about.html
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-06
 ---
 
 <div class="kp" markdown="1">
@@ -109,10 +109,10 @@ last_modified_at: 2026-11-05
 <p class="section-kicker">04 / SELECTED ACADEMIC WORK</p>
 ## Publications and manuscripts
 </div>
-<p class="section-intro">The site labels works in preparation separately and links to the external profile for the verified publication record.</p>
+<p class="section-intro">Published research is listed separately from manuscripts in preparation.</p>
 </div>
 <div class="selected-grid">
-<article class="selected-item"><span class="status-label">PREPARING FOR SUBMISSION</span><h3>Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀</h3><p>Co-authors: Hari Varma R and Himadri Chakraborty.</p></article>
+<article class="selected-item"><span class="status-label">PUBLISHED · 2026</span><h3>Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀</h3><p>Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. <em>J. Phys. B: At. Mol. Opt. Phys.</em> 59 235201. <a href="https://doi.org/10.1088/1361-6455/aec33c">DOI: 10.1088/1361-6455/aec33c</a>.</p></article>
 <article class="selected-item"><span class="status-label">MANUSCRIPT IN PREPARATION</span><h3>Angle- and energy-resolved photoelectron distribution of C₆₀ versus C₂₄₀ fullerene</h3><p>Co-authors: Hari Varma R and Himadri Chakraborty.</p></article>
 <article class="selected-item"><span class="status-label">MANUSCRIPT IN PREPARATION</span><h3>Photoelectron angular-distribution studies of Na₂₀ and Na₉₂ clusters</h3><p>Co-authors: Hari Varma R and Himadri Chakraborty.</p></article>
 </div>
