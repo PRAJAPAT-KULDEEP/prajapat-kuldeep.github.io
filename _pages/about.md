@@ -44,7 +44,7 @@ last_modified_at: 2026-12-06
 <section class="kp-section" id="introduction" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
-<p class="section-kicker">01 / ACADEMIC INTRODUCTION</p>
+<p class="section-kicker">ACADEMIC INTRODUCTION</p>
 ## Research across finite many-electron systems
 </div>
 <p class="section-intro">IIT Mandi · School of Physical Sciences · Ph.D. scholar since 2022</p>
@@ -56,7 +56,7 @@ last_modified_at: 2026-12-06
 <section class="kp-section" id="interests" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
-<p class="section-kicker">02 / RESEARCH INTERESTS</p>
+<p class="section-kicker">RESEARCH INTERESTS</p>
 ## Systems, processes, and observables
 </div>
 <p class="section-intro">Questions about how confinement and collective electronic motion shape emission after light interacts with matter.</p>
@@ -69,7 +69,7 @@ last_modified_at: 2026-12-06
 <section class="kp-section" id="featured-research" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
-<p class="section-kicker">03 / FEATURED RESEARCH</p>
+<p class="section-kicker">FEATURED RESEARCH</p>
 ## A research dossier
 </div>
 <p class="section-intro">Selected topics from my current research directions and manuscripts in preparation.</p>
@@ -106,7 +106,7 @@ last_modified_at: 2026-12-06
 <section class="kp-section" id="selected-publications" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
-<p class="section-kicker">04 / SELECTED ACADEMIC WORK</p>
+<p class="section-kicker">SELECTED ACADEMIC WORK</p>
 ## Publications and manuscripts
 </div>
 <p class="section-intro">Published research is listed separately from manuscripts in preparation.</p>
@@ -119,20 +119,6 @@ last_modified_at: 2026-12-06
 <p class="section-more"><a href="{{ '/publications/' | relative_url }}">Full publication, poster, and presentation record <span aria-hidden="true">↗</span></a> · <a href="https://scholar.google.com/citations?user=R3HZ-pkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></p>
 </section>
 
-<section class="kp-section" id="highlights" markdown="1">
-<div class="section-heading" markdown="1">
-<div markdown="1">
-<p class="section-kicker">05 / ACADEMIC HIGHLIGHTS</p>
-## Academic record
-</div>
-<p class="section-intro">A brief entry point to verified qualifications and academic contributions.</p>
-</div>
-<div class="highlight-grid">
-<div class="highlight-item"><span class="highlight-year">2022</span><strong>Qualified GATE</strong><span>Qualification listed in my CV.</span></div>
-<div class="highlight-item"><span class="highlight-year">2023–2024</span><strong>Conference presentations</strong><span>Work presented at ICPEAC, DAMOP, and the 9th ISAMP Topical Conference.</span></div>
-<div class="highlight-item"><span class="highlight-year">2025–2026</span><strong>Research posters</strong><span>Posters listed for NCAMP, IAMNOP, and WUFXS.</span></div>
-</div>
-<p class="section-more"><a href="{{ '/cv/' | relative_url }}">View the full academic CV <span aria-hidden="true">↗</span></a> · <a href="{{ '/kuldeep-prajapat/' | relative_url }}">News and highlights <span aria-hidden="true">→</span></a></p>
-</section>
+
 
 </div>
