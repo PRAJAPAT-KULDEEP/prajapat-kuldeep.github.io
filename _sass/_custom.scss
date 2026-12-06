@@ -2060,3 +2060,29 @@ html[data-theme="dark"] .kp.research-page .research-methods {
   .kp.research-page .research-index { display: grid; grid-template-columns: 1fr 1fr; }
   .kp.research-page .research-index a { padding: .4rem .3rem; }
 }
+
+
+/* WUFXS 2026: apply the same natural-size, centered framing to the three
+   middle portrait photographs (Ivanov, Trinter and Cederbaum). Preserve each
+   source aspect ratio; do not crop or stretch the original photographs. */
+.kp .gallery-section--wufxs .gallery-card--supporting {
+  width: fit-content;
+  max-width: 100%;
+  justify-self: center;
+}
+.kp .gallery-section--wufxs .gallery-card--supporting .gallery-image-frame {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.kp .gallery-section--wufxs .gallery-card--supporting .gallery-image-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 560px;
+  object-fit: contain;
+  object-position: center;
+}
