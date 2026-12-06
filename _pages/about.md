@@ -144,8 +144,6 @@ last_modified_at: 2026-12-06
 </div>
 </section>
 
-</section>
-
 <section class="kp-section" id="selected-publications" markdown="1">
 <div class="section-heading" markdown="1">
 <div markdown="1">
