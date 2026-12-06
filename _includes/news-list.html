@@ -11,7 +11,10 @@
 <div class="news-card__body">
 <p class="meta">{{ item.date | escape }}{% if item.label %} · {{ item.label | escape }}{% endif %}</p>
 <h3>{{ item.title | escape }}</h3>
-<p>{{ item.text | escape }}</p>
+{%- if item.authors -%}<p class="news-card__authors">{{ item.authors | escape }}</p>{%- endif -%}
+{%- if item.citation -%}<p class="news-card__citation"><em>{{ item.citation | escape }}</em></p>{%- endif -%}
+{%- if item.text -%}<p>{{ item.text | escape }}</p>{%- endif -%}
+{%- if item.abstract -%}<details class="news-card__abstract"><summary>Read abstract</summary><p>{{ item.abstract | escape }}</p></details>{%- endif -%}
 {%- if item.link -%}<a class="news-card__link" href="{{ news_href }}">{{ item.link_label | default: "Read more" | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
 </div>
 </article>
