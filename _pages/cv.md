@@ -53,16 +53,19 @@ I study the structural and ultrafast electronic dynamics of atomic clusters, ful
 
 ## Publications and manuscripts
 
-For the verified publication record and citation details, see [Google Scholar](https://scholar.google.com/citations?user=R3HZ-pkAAAAJ&hl=en).
+### Published article
+
+- **Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀**  
+  Kuldeep Prajapat, Hari Varma R, Mohamed El-Amine Madjet, and Himadri S. Chakraborty. *Journal of Physics B: Atomic, Molecular and Optical Physics* **59**, 235201 (2026). Published 30 November 2026. [https://doi.org/10.1088/1361-6455/aec33c](https://doi.org/10.1088/1361-6455/aec33c).
 
 ### Manuscripts in preparation
 
-- **Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀**  
-  Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. Preparing for submission.
 - **Angle- and energy-resolved photoelectron distribution of C₆₀ versus C₂₄₀ fullerene**  
   Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. Manuscript in preparation.
 - **Photoelectron angular-distribution studies of Na₂₀ and Na₉₂ clusters**  
   Kuldeep Prajapat, Hari Varma R, and Himadri Chakraborty. Manuscript in preparation.
+
+For the complete publication record, see [Google Scholar](https://scholar.google.com/citations?user=R3HZ-pkAAAAJ&hl=en).
 
 ## Conference presentations and posters
 
