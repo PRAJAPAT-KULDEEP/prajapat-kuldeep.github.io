@@ -2039,3 +2039,135 @@ html[data-theme="dark"] .kp.research-page .research-methods {
   object-fit: contain;
   object-position: center;
 }
+
+
+/* ==========================================================================
+   EDITORIAL CLEANUP — remove decorative, template-like visual effects
+   Preview branch only. Preserve page content, navigation, and image assets.
+   ========================================================================== */
+
+:root {
+  --kp-accent: #465b68;
+  --kp-link: #315b70;
+}
+
+/* Use quiet, consistent page surfaces instead of alternating colour washes. */
+.kp > section.kp-section:nth-of-type(odd),
+.kp > section.kp-section:nth-of-type(even),
+.kp > section.kp-section:nth-of-type(3n),
+.kp.research-page .research-hero,
+.kp.research-page .research-methods,
+.kp.research-page .research-index,
+.kp.research-page .project-question {
+  background-color: var(--kp-paper) !important;
+  background-image: none !important;
+}
+
+/* Remove decorative glow, gradient, and grid treatments. */
+.kp .hero,
+.kp .research-hero,
+.kp .dossier-card,
+.kp .research-card,
+.kp .research-methods,
+.kp .research-intro,
+.kp .research-index {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.kp .hero::before,
+.kp .hero::after,
+.kp .research-hero::before,
+.kp .research-hero::after,
+.kp .dossier-card::before,
+.kp .dossier-card::after,
+.kp .research-card::before,
+.kp .research-card::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Replace multicolour card bands with one restrained border treatment. */
+.kp .dossier-card,
+.kp .research-card {
+  border-top: 1px solid var(--kp-rule) !important;
+  border-left: 1px solid var(--kp-rule);
+  border-right: 1px solid var(--kp-rule);
+  border-bottom: 1px solid var(--kp-rule);
+}
+
+/* No hover lift or animated shadow changes. */
+.kp .dossier-card,
+.kp .research-card,
+.kp .research-index a {
+  transform: none !important;
+  transition: none !important;
+}
+
+.kp .dossier-card:hover,
+.kp .research-card:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Neutralise coloured strips and accent bars without changing page structure. */
+.kp .research-hero,
+.kp .research-hero__visual,
+.kp .project-question,
+.kp .section-more {
+  border-left-color: var(--kp-rule) !important;
+}
+
+.kp .dossier-card:nth-child(n),
+.kp .research-card:nth-child(n),
+.kp .method-list li:nth-child(n) {
+  border-top-color: var(--kp-rule) !important;
+  border-left-color: var(--kp-rule) !important;
+}
+
+/* Remove uppercase tracking effects from compact labels. */
+.kp .eyebrow,
+.kp .section-kicker,
+.kp .section-kicker *,
+.kp .meta,
+.kp .status-label,
+.kp .project-question strong,
+.kp .research-intro__label,
+.kp .interest-tags li {
+  font-variant: normal;
+  letter-spacing: normal !important;
+  text-transform: none;
+}
+
+/* Keep body copy naturally aligned for comfortable scientific reading. */
+#main .kp p,
+#main .kp li,
+#main .kp dd,
+#main .kp .research-intro p,
+#main .kp .project-question,
+#main .kp .project-details dd {
+  text-align: left !important;
+  text-justify: auto !important;
+  hyphens: auto;
+}
+
+/* Keep the existing content hierarchy while removing ornamental number styling. */
+.kp .dossier-no,
+.kp .project-index,
+.kp .research-index a span {
+  color: var(--kp-muted) !important;
+  font-family: inherit !important;
+  font-weight: 500 !important;
+  letter-spacing: normal !important;
+}
+
+/* Respect reduced-motion preferences and avoid unnecessary hover animation. */
+@media (prefers-reduced-motion: reduce) {
+  .kp *,
+  .kp *::before,
+  .kp *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
