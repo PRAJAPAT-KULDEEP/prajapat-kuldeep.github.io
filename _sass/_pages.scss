@@ -1,5 +1,5 @@
 /* ==========================================================================
-   INNER PAGES: Publications, CV, Vlog, its articles, Contact and Gallery
+   INNER PAGES: News, Publications, CV, Vlog, its articles, Contact and Gallery
    A page gets this design with one line in its front matter, for example
        look: butter        (pearl, sage, butter or rose: the colour of its top)
    Frames: _layouts/sheet.html (Publications, CV), _layouts/article.html (articles),
@@ -163,6 +163,27 @@ body.look #main { max-width: none; margin: 0; padding: 0 !important; background:
   .contact-profile-links li:has(> a:only-of-type):not(:has(.fa-users)) a::after { position: absolute; inset: -4px 0 0; content: ""; } /* the whole card can be pressed */
   .contact-profile-links ~ p { max-width: none; margin: 2rem var(--pad) var(--space); color: var(--kp-muted); }
 
+  /* --- News and highlights: one coloured band for every entry, picture beside text --- */
+  .kp > section.news-section { display: block; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+  .news-grid { display: block; }
+  .news-grid > .news-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; overflow: visible; margin: 0; padding: var(--space) var(--pad); border: 0; border-radius: 0; background: var(--ground); box-shadow: none; }
+  .news-card:nth-child(3n + 1) { --ground: var(--sage); --ink: var(--sage-ink); }
+  .news-card:nth-child(3n + 2) { --ground: var(--butter); --ink: var(--butter-ink); }
+  .news-card:nth-child(3n) { --ground: var(--rose); --ink: var(--rose-ink); }
+  .news-card .news-card__media { display: block; align-self: start; margin: 0; border: 0; background: none; }
+  .news-card .news-card__media img { display: block; width: 100%; max-width: none; height: auto; margin: 0; border: 0; border-radius: 0; }
+  .news-card .news-card__body { display: block; min-width: 0; max-width: 38rem; padding: 0; }
+  .news-card .meta { margin: 0; color: var(--ink); font-size: .9375rem; font-weight: 600; letter-spacing: .01em; line-height: 1.4; text-transform: none; }
+  .news-card h3 { margin: .75rem 0 1.25rem; color: var(--on-field); font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 350; letter-spacing: -.02em; line-height: 1.1; }
+  .news-card .news-card__body p:not(.meta) { margin: 0; color: var(--on-field); font-size: 1.0625rem; line-height: 1.6; }
+  .news-card .news-card__authors + .news-card__citation { margin-top: .25rem !important; }
+  .news-card .news-card__abstract { margin: 1rem 0 0; }
+  .news-card .news-card__abstract summary { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--field-label); font-family: var(--sans); font-size: 1.0625rem; font-weight: 600; text-decoration-thickness: 1px; }
+  .news-card .news-card__abstract p { padding: .5rem 0 1rem; }
+  .news-card .news-card__link { display: flex; align-items: center; gap: .4em; width: max-content; max-width: 100%; min-height: 2.75rem; margin: 0; padding: 0; color: var(--field-label); font-size: 1.0625rem; font-weight: 600; text-decoration: underline; }
+  .news-card p + .news-card__link { margin-top: 1rem; }
+  .news-card .news-card__link:hover { color: var(--on-field); }
+
   /* --- Gallery --- */
   .kp > section.gallery-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; margin: 0; padding: var(--space) var(--pad); border: 0; background: var(--ground); }
   .kp > section.gallery-section:nth-of-type(3n + 1) { --ground: var(--sage); --ink: var(--sage-ink); }
@@ -219,6 +240,7 @@ body.look #main { max-width: none; margin: 0; padding: 0 !important; background:
     .gallery-section.kp-section { grid-template-columns: 17rem minmax(0, 1fr) !important; column-gap: 4rem; }
     .gallery-section .section-heading { position: sticky; top: calc(4.5rem + 2rem); align-self: start; }
     .contact-profile-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .news-grid > .news-card--image { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; }
   }
 }
 /* --- On paper: a plain CV or publication list, without colours and photos of the screen version --- */
@@ -252,5 +274,8 @@ body.look #main { max-width: none; margin: 0; padding: 0 !important; background:
     .contact-profile-links, .vlog-articles, .kp > .empty, .kp > p { margin-inline: 0; }
     .kp > section.gallery-section { display: block; padding: 1rem 0; background: none; }
     .gallery-section .gallery-card { max-width: 11cm; }
+    .news-grid > .news-card { display: grid; grid-template-columns: 5.5cm minmax(0, 1fr); gap: .75cm; padding: .9rem 0; border-top: 1px solid var(--kp-rule); background: none; break-inside: avoid; }
+    .news-card h3 { margin: .3rem 0 .5rem; font-size: 15pt; }
+    .news-card .news-card__body :is(p, .meta, a, summary) { min-height: 0; font-size: 10.5pt !important; line-height: 1.4; }
   }
 }

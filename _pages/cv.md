@@ -11,7 +11,7 @@ redirect_from:
   - /teaching/2014-spring-teaching-1
   - /teaching/2015-spring-teaching-1
   - /resume
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-25
 ---
 
 **Kuldeep Prajapat**
@@ -79,7 +79,7 @@ For the complete publication record, see [Google Scholar](https://scholar.google
 - **Photoelectron Angular-Distribution Studies of Na₂₀ and Na₉₂ Clusters**  
   9th ISAMP Topical Conference, PRL, Ahmedabad, Gujarat, India. February 15–17, 2024.
 - **Wigner Time Delay in the Spillover Plasmon Resonance Region of Na Clusters**  
-  DAMOP 2023: 54th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics, Washington, DC, USA. June 5–9, 2023.
+  DAMOP 2023: 54th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics, Spokane, Washington, USA. June 5–9, 2023.
 - **Resonant Intercluster Coulombic Decay in the Photoionization of Na₂₀ Confined Inside C₂₄₀**  
   ICPEAC 2023: XXXIII International Conference on Photonic, Electronic and Atomic Collisions, Ottawa, Canada. July 25–August 1, 2023.
 

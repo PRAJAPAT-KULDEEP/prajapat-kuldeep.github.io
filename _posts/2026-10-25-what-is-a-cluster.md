@@ -1,7 +1,7 @@
 ---
-title: "What Is Atomic Cluster? A Short Introduction to Atomic Cluster Physics"
+title: "What Is an Atomic Cluster? A Short Introduction to Atomic Cluster Physics"
 date: 2026-10-25
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-25
 permalink: /vlog/what-is-a-cluster/
 categories:
   - vlog
@@ -21,19 +21,20 @@ redirect_from:
 ---
 The basic meaning of a cluster is a group of two or more units of the same kind that work collectively as a single entity. These units can be anything, such as computers in a computer cluster, galaxies in a galaxy cluster, or atoms in an atomic cluster. So, anything that comes together and behaves collectively can be called a cluster. 
 
-On this page i will be writing about the atomic cluster. Atomic clusters are also known as nanoparticles. Before they were identified as clusters, they were used in glass matrices or silver chloride (AgCl) for photography. Cluster physics is an interdisciplinary filed. they are used in chemistry, material science, quantum information, physics and etc.
+On this page I will be writing about the atomic cluster. Atomic clusters are also known as nanoparticles. Before they were identified as clusters, they were used in glass matrices or silver chloride (AgCl) for photography. Cluster physics is an interdisciplinary field. Clusters are used in chemistry, materials science, quantum information, physics, etc.
 Clusters can be classified into different types, such as ionic clusters, covalent clusters, metal clusters, and van der Waals clusters, among others. Examples of these respective types include NaClₙ and CaClₙ for ionic clusters; Bₙ (boron clusters), C₆₀ (fullerene), and P₄ (white phosphorus) for covalent clusters; Naₙ (sodium clusters) and Cuₙ (copper clusters) for metal clusters; and Arₙ (argon clusters) and Neₙ (neon clusters) for van der Waals clusters.
-Atomic cluster are interesting because they can be in different size and shape and their properties can change dramatically when just a few atoms are added or removed.
-however my research cover the study how light interacts with atomic clusters (Na₂₀), fullerenes, and endohedral systems. 
+Atomic clusters are interesting because they can be of different sizes and shapes, and their properties can change dramatically when just a few atoms are added or removed.
+However, my research covers the study of how light interacts with atomic clusters (Na₂₀), fullerenes, and endohedral systems. 
 
 This page introduces the basic idea behind clusters and explains why they are useful for understanding electronic motion at the nanoscale. For an overview of my current questions and methods, see the [research page]({{ '/research/' | relative_url }}); a list of published work, manuscripts in preparation, posters, and presentations is available on the [publications page]({{ '/publications/' | relative_url }}).
 
 **Properties of Clusters**
-  1) Magic Number
-  2) Optical response
-    1) Plasmonic Resonances
-     2) Surface effects
-        
+
+1. Magic Number
+2. Optical response
+   1. Plasmonic Resonances
+   2. Surface effects
+
 ## How is a cluster different from an atom or a solid?
 
 An atom has a nucleus surrounded by electrons. A bulk solid contains an enormous number of atoms, and its properties are often described using concepts such as bands and bulk collective modes. A cluster contains a finite number of atoms, so its size, shape, and atomic arrangement can strongly influence its electronic structure.
