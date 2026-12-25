@@ -9,6 +9,8 @@ redirect_from:
   - /portfolio/portfolio-1/
   - /portfolio/portfolio-2/
 last_modified_at: 2026-12-07
+social_image: "/images/share-research.jpg"
+social_image_alt: "Understanding how electrons respond, move and interact. Research by Kuldeep Prajapat, with a drawing of a C60 molecule excited by a light pulse"
 ---
 
 <div class="kp research-page" markdown="1">

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- The pictures that appear when somebody shares a link: 1200 x 630 px. Open share.html#home, #research or #cluster in a 1200 x 630 window and save what it shows as images/share-….jpg.
+     Words are Kuldeep's own, from the pages. Colours are the light ones from _sass/_colours.scss. -->
+<html lang="en"><head><meta charset="utf-8"><title>Share pictures</title>
+<style>
+@font-face { font-family: "KP Serif"; src: url(../../assets/fonts/kp-serif.woff2); font-weight: 300 600; }
+@font-face { font-family: "KP Sans"; src: url(../../assets/fonts/kp-sans.woff2); font-weight: 400 700; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+section { display: none; position: relative; overflow: hidden; width: 1200px; height: 630px; padding: 0 0 14px 64px; background: var(--ground); color: #201d1c; font-family: "KP Sans"; }
+section:target { display: block; }
+section::after { position: absolute; right: 0; bottom: 0; left: 0; height: 14px; background: linear-gradient(90deg, #911342 0 25%, #f58e9f 25% 50%, #d4be57 50% 75%, #89b45e 75% 100%); content: ""; }
+.words { position: absolute; top: 0; bottom: 14px; left: 64px; display: flex; flex-direction: column; justify-content: center; }
+h1 { margin: 0; font-family: "KP Serif"; font-weight: 300; letter-spacing: -.03em; line-height: .96; }
+p { margin: 0; line-height: 1.2; }
+.what { font-size: 41px; font-weight: 600; color: #911342; }
+.who { margin-top: 14px; font-size: 34px; color: #433b39; }
+img, svg { position: absolute; display: block; }
+#home { --ground: #efece8; } #home h1 { margin: 0 0 40px -7px; font-size: 172px; line-height: .9; } #home .words { width: 640px; } #home img { top: 38px; right: 34px; width: 540px; height: 540px; }
+#research { --ground: #d2e1c6; } #research .words { width: 560px; } #research h1 { margin: 0 0 40px -3px; font-size: 87px; line-height: 1; } #research .what { color: #24552d; } #research .who { color: #201d1c; } #research img { top: 11px; right: 22px; height: 594px; }
+#cluster { --ground: #fad5d9; } #cluster .words { width: 660px; } #cluster h1 { margin: 0 0 36px -5px; font-size: 122px; } #cluster .what { max-width: 520px; color: #8d1c43; } #cluster .who { color: #201d1c; } #cluster svg { top: 58px; right: 46px; width: 500px; height: 500px; }
+</style></head><body>
+<section id="home"><img src="portrait.webp" alt=""><div class="words"><h1>Kuldeep Prajapat</h1><p class="what">Cluster Photoionization and Attosecond Dynamics</p><p class="who">Indian Institute of Technology Mandi</p></div></section>
+<section id="research"><img src="../../assets/images/research/c60-infographic-1254.webp" alt=""><div class="words"><h1>Understanding how electrons respond, move and interact.</h1><p class="what">Kuldeep Prajapat</p><p class="who">Indian Institute of Technology Mandi</p></div></section>
+<section id="cluster"><svg viewBox="-100 -100 200 200" id="atoms" aria-hidden="true"></svg><div class="words"><h1>What Is an Atomic Cluster?</h1><p class="what">A Short Introduction to Atomic Cluster Physics</p><p class="who">Kuldeep Prajapat</p></div></section>
+<script>
+{ // A cluster of 13 atoms: one in the middle, twelve on the corners of an icosahedron around it (the first closed shell, magic number 13)
+  const g = (1 + Math.sqrt(5)) / 2, R = 62 / Math.hypot(1, g), a = [[0, 0, 0]]; for (const s of [1, -1]) for (const t of [g, -g]) a.push([0, s, t], [s, t, 0], [t, 0, s]);
+  const turn = ([x, y, z]) => { const p = 0.00, q = 1.20, X = x * Math.cos(p) + z * Math.sin(p), Z = -x * Math.sin(p) + z * Math.cos(p); return [X * R, (y * Math.cos(q) - Z * Math.sin(q)) * R, (y * Math.sin(q) + Z * Math.cos(q)) * R]; };
+  const c = a.map(turn); let out = '<circle r="98" fill="#fefefd"/>'; const parts = [];
+  for (let i = 0; i < 13; i++) { for (let j = i + 1; j < 13; j++) { const d = Math.hypot(...c[i].map((v, k) => v - c[j][k])); if (d < 2.02 * R) parts.push([(c[i][2] + c[j][2]) / 2 - 6, `<line x1="${c[i][0]}" y1="${c[i][1]}" x2="${c[j][0]}" y2="${c[j][1]}" stroke="#8d1c43" stroke-width="1.5"/>`]); }
+    const f = (c[i][2] / 62 + 1) / 2, col = i === 0 ? '#e9cf6b' : f > .74 ? '#911342' : f > .5 ? '#b5476d' : f > .26 ? '#d98ba4' : '#efc0cb'; parts.push([c[i][2], `<circle cx="${c[i][0]}" cy="${c[i][1]}" r="${(14 * (1 + .16 * (f - .5) * 2)).toFixed(1)}" fill="${col}" stroke="#fefefd" stroke-width="1.6"/>`]); }
+  document.getElementById('atoms').innerHTML = out + parts.sort((p, q) => p[0] - q[0]).map((p) => p[1]).join(''); }
+</script></body></html>

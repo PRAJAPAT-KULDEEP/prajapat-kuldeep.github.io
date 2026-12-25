@@ -15,7 +15,8 @@ tags:
   - plasmonic systems
   - collective excitation
 excerpt: "A beginner-friendly introduction to atomic clusters, their size-dependent properties, and why they are useful for studying collective electronic motion."
-social_image: "/images/article-page-preview.png"
+social_image: "/images/share-atomic-cluster.jpg"
+social_image_alt: "What Is an Atomic Cluster? A Short Introduction to Atomic Cluster Physics, by Kuldeep Prajapat"
 redirect_from:
   - /kuldeep-prajapat/vlog/what-is-a-cluster/
 ---

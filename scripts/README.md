@@ -23,9 +23,10 @@ Requirements:
 The output is byte-reproducible for a given Pillow/font version and is committed
 to the repo, so the build itself does not need Pillow.
 
-(The site now uses `images/site-preview.png` as its default social image; its
-editable source is `images/site-preview.svg`. Articles can set their own with
-`social_image:` in the front matter, e.g. `images/article-page-preview.png`.)
+(The site now uses `images/share-home.jpg` as its default social image. Its
+editable source, and that of the pictures for the Research page and the cluster
+article, is `scripts/share-pictures/share.html`. A page sets its own picture with
+`social_image:` and `social_image_alt:` in the front matter.)
 
 ## `optimize_images.py`
 

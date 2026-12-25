@@ -1,0 +1,35 @@
+# Kuldeep Prajapat
+
+> Kuldeep Prajapat is a Ph.D. scholar in atomic, molecular and optical (AMO) physics at the School of Physical Sciences, Indian Institute of Technology Mandi (IIT Mandi), India. He works in theoretical and computational AMO physics and studies the photoionization and ultrafast electron dynamics of atomic clusters, fullerenes and endohedral systems. This is his academic website.
+
+- Systems: sodium and metal clusters (Na₂₀, Na₉₂), fullerenes (C₆₀, C₂₄₀), and endohedral systems (Mg@C₆₀, Ar@C₆₀, Na₂₀@C₂₄₀)
+- Processes: photoionization, collective plasmon resonances, Fano resonances, interatomic and intercluster Coulombic decay (ICD, including resonant and plasmonic ICD), attosecond photoemission time delays
+- Observables: cross sections, photoelectron angular distributions, the angular anisotropy parameter β, Eisenbud–Wigner–Smith and streaking delays
+- Methods: density-functional and time-dependent density-functional theory (DFT/TDDFT), classical-trajectory Monte Carlo (CTMC) simulations
+- Developing direction: photoion–electron density matrices, coherence and entanglement in photoemission
+- Advisor: Prof. Hari Varma R. Ph.D. since August 2022
+
+The website lists published work separately from manuscripts in preparation. Please don't describe manuscripts in preparation as published results.
+
+## Published article
+
+- [Single-electron photoexcitation ICD resonances riding with plasmons in Na₂₀@C₂₄₀](https://doi.org/10.1088/1361-6455/aec33c): Kuldeep Prajapat, Hari R Varma, Mohamed El-Amine Madjet and Himadri S Chakraborty, J. Phys. B: At. Mol. Opt. Phys. 59, 235201 (2026)
+
+## Main pages
+
+- [Homepage](https://prajapat-kuldeep.github.io/): academic introduction, research interests and current research
+- [Research](https://prajapat-kuldeep.github.io/research/): the research areas, with the status of each, and interactive figures
+- [Publications](https://prajapat-kuldeep.github.io/publications/): published article with abstract, posters, manuscripts in preparation
+- [CV](https://prajapat-kuldeep.github.io/cv/): education, research methods, conferences
+- [News and highlights](https://prajapat-kuldeep.github.io/kuldeep-prajapat/): recent paper and conferences
+- [Contact](https://prajapat-kuldeep.github.io/contact/): email and academic profiles
+
+## Science communication
+
+- [What Is an Atomic Cluster? A Short Introduction to Atomic Cluster Physics](https://prajapat-kuldeep.github.io/vlog/what-is-a-cluster/): article for beginners
+- [Vlog](https://prajapat-kuldeep.github.io/vlog/): articles and videos
+
+## Optional
+
+- [Google Scholar](https://scholar.google.com/citations?user=R3HZ-pkAAAAJ&hl=en): complete publication record
+- [Gallery](https://prajapat-kuldeep.github.io/gallery/): photos from conferences
