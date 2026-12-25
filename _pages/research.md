@@ -25,7 +25,11 @@ last_modified_at: 2026-12-07
     </div>
   </div>
   <figure class="research-hero__visual">
-    <img src="{{ '/assets/images/research/Neon%20C%E2%82%86%E2%82%80%20Ultrafast%20Excitation%20Infographic.png' | relative_url }}" alt="Infographic showing ultrafast excitation of C₆₀ and measurable photoelectron signatures." loading="eager" decoding="async">
+    <picture>
+      <source type="image/webp" srcset="{{ '/assets/images/research/c60-infographic-720.webp' | relative_url }} 720w, {{ '/assets/images/research/c60-infographic-1254.webp' | relative_url }} 1254w" sizes="(min-width: 60rem) min(44vw, 738px), 100vw">
+      <img width="1254" height="1254" src="{{ '/assets/images/research/Neon%20C%E2%82%86%E2%82%80%20Ultrafast%20Excitation%20Infographic.png' | relative_url }}" alt="Infographic showing ultrafast excitation of C₆₀ and measurable photoelectron signatures." loading="lazy" decoding="async">
+    </picture>
+{% include research-hero.html %}
   </figure>
 </section>
 
@@ -41,6 +45,8 @@ last_modified_at: 2026-12-07
   <a href="#photoemission-time-delays"><span>04</span> Attosecond delays</a>
   <a href="#endohedral-fullerene-photoionization"><span>05</span> Endohedral systems</a>
 </nav>
+
+{% include scroll-story.html %}
 
 <section class="research-projects" id="research-projects" aria-labelledby="research-projects-title">
   <div class="research-section-heading">
@@ -61,6 +67,7 @@ last_modified_at: 2026-12-07
 <div><dt>My focus</dt><dd>Current research direction: angular-distribution studies of atomic clusters, including Na₂₀ and Na₉₂.</dd></div>
 <div><dt>Status</dt><dd>Manuscript in preparation with Hari Varma R and Himadri Chakraborty. No results are presented here as published findings.</dd></div>
 </dl>
+{% include beta-figure.html %}
 </article>
 
 <article class="research-card" id="fullerene-photoelectron-distributions">
@@ -94,6 +101,7 @@ last_modified_at: 2026-12-07
 <div><dt>My focus</dt><dd>Attosecond photoemission time delays in metal clusters, fullerenes, and endohedral systems.</dd></div>
 <div><dt>Status</dt><dd>A presentation on Wigner time delay in the spillover plasmon resonance region of sodium clusters is listed for DAMOP 2023. Current directions are ongoing.</dd></div>
 </dl>
+{% include streaking-figure.html %}
 </article>
 
 
@@ -111,7 +119,7 @@ last_modified_at: 2026-12-07
 </div>
 </section>
 
-<section class="research-methods" aria-labelledby="methods-title">
+<section class="research-methods" id="research-methods" aria-labelledby="methods-title">
 <div class="research-section-heading"><div><p class="section-kicker">TOOLS AND QUANTITIES</p><h2 id="methods-title">Methods &amp; observables</h2></div><p>Computational approaches and measurable quantities used to connect electronic structure with photoelectron emission.</p></div>
 <p class="section-kicker">METHODS AND OBSERVABLES</p>
 <ul class="interest-tags" aria-label="Research methods">

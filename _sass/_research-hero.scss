@@ -1,0 +1,219 @@
+/* ==========================================================================
+   RESEARCH PAGE: THE INFOGRAPHIC AS A LIVE DRAWING
+   Markup: _includes/research-hero.html   Movement: assets/js/research-hero.js
+   The picture it replaces stays in _pages/research.md. It is shown without
+   scripts, in older browsers, on paper, and whenever the script cannot load.
+   Lengths: --u is one unit of the drawing, 1254 units wide on large screens
+   (the size of the original picture) and 378 on phones.
+   ========================================================================== */
+@font-face { font-family: "KP Sans Italic"; src: url("../fonts/kp-sans-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+#main .kp.research-page :is(.c60__detail i, .project-details em) { font-family: "KP Sans Italic", var(--sans); }
+#main .kp.research-page .c60 { display: none; }
+@supports (width: 1cqw) {
+  @media not print {
+    .js #main .kp.research-page .research-hero__visual:not(.is-picture):has(> .c60) {
+      > picture { display: none; }
+      > .c60 { display: block; }
+    }
+  }
+}
+
+#main .kp.research-page .c60 {
+  /* All colours come from _colours.scss; the script reads the same ones */
+  --line: var(--field-label);
+  --spark: var(--field-label); /* the pulse, the electrons and the arrow: wine by day, light rose by night */
+  --ground: color-mix(in srgb, var(--field-deep) 82%, transparent);
+  --lit: color-mix(in srgb, var(--c) 24%, var(--field-deep));
+
+  container: c60 / inline-size;
+  position: relative;
+  width: 100%;
+  color: var(--on-field);
+  font-family: var(--sans);
+  line-height: 1.15;
+  text-align: center;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  /* The theme lets every span and link glide to a new place. Here nothing may glide: Firefox would start the page in the phone layout
+     and slide to the large one while the script reads the positions. */
+  :where(a, b, i, em, strong, span, button, svg, div) { transition: none; }
+  svg { display: block; width: 100%; height: 100%; }
+  button { appearance: none; margin: 0; cursor: pointer; touch-action: manipulation; }
+  :is(a, button, .c60__cage):focus-visible { outline: 3px solid var(--on-field); outline-offset: 3px; }
+
+  /* --- Phones: ring, cage and signatures above; the research focus in a panel below --- */
+  .c60__board { --u: calc(100cqw / 378); --wide: 0; position: relative; isolation: isolate; padding-top: calc(346 * var(--u)); }
+  .c60__ring { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: auto; pointer-events: none; }
+  .c60__ring--wide { display: none; }
+  .c60__line { fill: none; stroke: var(--line); stroke-linecap: round; }
+  .c60__dots { fill: var(--spark); }
+  .c60__rim { fill: var(--ring); }
+  .c60__tray { fill: var(--ball); }
+  .c60__live { position: absolute; top: 0; left: 0; width: 100%; height: calc(346 * var(--u)); pointer-events: none; opacity: 0; transition: opacity .6s ease-out; }
+  &.is-live .c60__live { opacity: 1; }
+  .c60__wave { position: absolute; top: calc(66 * var(--u)); left: calc(50 * var(--u)); width: calc(160 * var(--u)); height: calc(38 * var(--u)); }
+
+  .c60__pill {
+    display: grid;
+    place-content: center;
+    padding: 0;
+    border: 1.5px solid transparent;
+    border-radius: 99rem;
+    border-color: var(--line);
+    background: var(--field-deep);
+    color: var(--on-field);
+    font-family: var(--sans);
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  .c60__soft { color: var(--field-label); font-weight: 600; }
+
+  .c60__pulse {
+    position: absolute;
+    top: calc(5 * var(--u));
+    left: calc(96 * var(--u));
+    width: calc(186 * var(--u));
+    height: calc(48 * var(--u));
+    gap: .1em;
+    border-color: var(--spark);
+    font-size: max(14px, calc(15.5 * var(--u)));
+    transition: background-color .15s ease-out;
+  }
+  .c60__pulse .c60__soft { font-size: .84em; }
+  .c60__pulse:is(:hover, .is-hot) { background: color-mix(in srgb, var(--spark) 18%, var(--field-deep)); }
+  .c60__pulse:active { transform: scale(.985); }
+  .c60__pulse::after { position: absolute; top: 50%; right: calc(13 * var(--u)); width: calc(9 * var(--u)); height: calc(11 * var(--u)); background: var(--spark); clip-path: polygon(0 0, 100% 50%, 0 100%); content: ""; transform: translateY(-50%); }
+
+  .c60__name { position: absolute; top: calc(116 * var(--u)); left: calc(62 * var(--u)); display: flex; align-items: baseline; justify-content: center; gap: .3em; width: calc(112 * var(--u)); pointer-events: none; font-size: calc(23 * var(--u)); font-weight: 700; line-height: 1; text-shadow: 0 0 .35em var(--field), 0 0 .15em var(--field); }
+  .c60__name sub { position: static; font-size: .6em; line-height: 0; vertical-align: -.22em; }
+  .c60__name .c60__soft { color: var(--on-field); font-size: max(12px, calc(12.5 * var(--u))); }
+
+  .c60__cage { position: absolute; top: calc(150 * var(--u)); left: calc(46 * var(--u)); width: calc(144 * var(--u)); height: calc(144 * var(--u)); border-radius: 50%; cursor: grab; touch-action: pan-y; }
+  .c60__cage:active { cursor: grabbing; }
+
+  .c60__under { position: absolute; top: calc(303 * var(--u)); left: calc(78 * var(--u)); width: calc(140 * var(--u)); height: calc(24 * var(--u)); display: grid; place-content: center; color: var(--field-label); font-size: max(12.5px, calc(12.5 * var(--u))); white-space: nowrap; }
+  .c60__hint { transition: opacity .4s ease-out; pointer-events: none; }
+  .c60__hint.is-gone { opacity: 0; }
+  .c60__hint[hidden] { display: none; }
+  .c60__more { position: relative; color: var(--on-field); font-weight: 600; text-decoration: underline; text-decoration-color: var(--spark); text-underline-offset: .22em; }
+  .c60__more[hidden] { display: none; }
+  .c60__more::before { position: absolute; inset: -.9rem -.5rem; content: ""; }
+
+  .c60__icon {
+    display: block;
+    width: calc(var(--size) * var(--u));
+    height: calc(var(--size) * var(--u));
+    border: max(1.5px, calc(var(--size) * .046 * var(--u))) solid var(--c);
+    border-radius: 50%;
+    background: var(--field-deep);
+    color: var(--c);
+    transition: background-color .15s ease-out;
+  }
+  .c60__icon svg { overflow: visible; transform: scale(1.14); fill: none; stroke: currentcolor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  .c60__icon .c60__solid { fill: currentcolor; stroke: none; }
+  .c60__label { display: block; color: var(--on-field); font-weight: 600; }
+  .c60__formula { display: block; margin-top: .08em; color: var(--field-label); font-family: var(--serif); font-size: 1.04em; font-weight: 400; white-space: nowrap; }
+  .c60__formula i { font-family: "KP Math", var(--serif); }
+  .c60__detail { display: block; margin-top: .15em; color: var(--on-field-soft); font-weight: 400; }
+
+  #c60-signatures { position: absolute; top: calc(94 * var(--u)); right: calc(4 * var(--u)); min-width: calc(152 * var(--u)); height: calc(28 * var(--u)); padding: 0 .75em; font-size: max(12px, calc(12.8 * var(--u))); }
+  .c60__signature { --size: 35; position: absolute; left: calc(216 * var(--u)); display: grid; grid-template-columns: auto auto; align-items: center; justify-content: start; gap: calc(7 * var(--u)); width: calc(150 * var(--u)); min-height: calc(46 * var(--u)); padding: 0; border: 0; border-radius: .6rem; background: none; color: var(--on-field); font-family: var(--sans); font-size: max(12px, calc(12.5 * var(--u))); line-height: 1.12; text-align: start; }
+  .c60__signature .c60__label { max-width: 6.9em; }
+  .c60__signature:is(:hover, .is-hit, [aria-pressed="true"]) .c60__icon { background: var(--lit); }
+  .c60__signature[aria-pressed="true"] .c60__icon { background: var(--c); color: var(--field-deep); }
+  [data-signature="angles"] { --c: var(--sign-angles); top: calc(128 * var(--u)); }
+  [data-signature="beta"] { --c: var(--sign-beta); top: calc(175 * var(--u)); }
+  [data-signature="delays"] { --c: var(--sign-delays); top: calc(222 * var(--u)); }
+  [data-signature="spectrum"] { --c: var(--sign-spectrum); top: calc(269 * var(--u)); }
+
+  .c60__focus {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: calc(16 * var(--u)) calc(6 * var(--u));
+    margin: 0 calc(14 * var(--u));
+    padding: calc(30 * var(--u)) calc(10 * var(--u)) calc(18 * var(--u));
+    border: 2px solid var(--line);
+    border-radius: calc(26 * var(--u));
+    background: var(--ball);
+  }
+  #c60-focus { position: absolute; top: calc(-15 * var(--u)); left: 50%; width: calc(178 * var(--u)); height: calc(30 * var(--u)); font-size: max(14px, calc(14.5 * var(--u))); transform: translateX(-50%); }
+  .c60__topic { --size: 40; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: calc(8 * var(--u)); min-height: 44px; border-radius: .6rem; color: var(--on-field); font-size: max(12px, calc(12.5 * var(--u))); text-align: start; text-decoration: none; }
+  .c60__topic:is(:hover, :focus-visible) .c60__icon { background: var(--lit); }
+  .c60__topic:hover .c60__label { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  .c60__topic--atom { --c: var(--sign-angles); }
+  .c60__topic--methods { --c: var(--sign-delays); }
+  .c60__topic--plasmon { --c: var(--spark); }
+  .c60__topic--phenomena { --c: var(--sign-spectrum); }
+}
+
+/* --- Large screens: the composition of the original picture --- */
+@container c60 (min-width: 470px) {
+  #main .kp.research-page .c60 {
+    .c60__board { --u: calc(100cqw / 1254); --wide: 1; padding-top: 100%; }
+    .c60__ring--wide { display: block; }
+    .c60__ring--narrow { display: none; }
+    .c60__live { top: calc(140 * var(--u)); left: calc(150 * var(--u)); width: calc(780 * var(--u)); height: calc(730 * var(--u)); }
+    .c60__wave { top: calc(166 * var(--u)); left: calc(290 * var(--u)); width: calc(616 * var(--u)); height: calc(148 * var(--u)); }
+
+    .c60__pill { border-width: max(1.5px, calc(3.4 * var(--u))); }
+    .c60__pulse { top: calc(56 * var(--u)); left: calc(407 * var(--u)); width: calc(440 * var(--u)); height: calc(100 * var(--u)); font-size: calc(34 * var(--u)); }
+    .c60__pulse::after { right: calc(34 * var(--u)); width: calc(18 * var(--u)); height: calc(22 * var(--u)); }
+    .c60__name { top: calc(334 * var(--u)); left: calc(500 * var(--u)); display: grid; justify-items: center; gap: .06em; width: calc(240 * var(--u)); font-size: calc(66 * var(--u)); }
+    .c60__name .c60__soft { font-size: max(11.6px, calc(27 * var(--u))); }
+    .c60__cage { top: calc(437 * var(--u)); left: calc(435 * var(--u)); width: calc(370 * var(--u)); height: calc(370 * var(--u)); }
+    .c60__under { top: calc(772 * var(--u)); left: calc(196 * var(--u)); width: calc(300 * var(--u)); height: calc(40 * var(--u)); font-size: max(12.5px, calc(24 * var(--u))); }
+
+    #c60-signatures { top: calc(256 * var(--u)); right: calc(68 * var(--u)); min-width: calc(320 * var(--u)); padding: 0 .6em; height: calc(60 * var(--u)); font-size: max(11.6px, calc(27 * var(--u))); }
+    .c60__signature { --size: 104; left: calc(896 * var(--u)); gap: calc(16 * var(--u)); width: calc(310 * var(--u)); min-height: 0; font-size: max(11.6px, calc(25 * var(--u))); }
+    [data-signature="angles"] { top: calc(330 * var(--u)); }
+    [data-signature="beta"] { top: calc(452 * var(--u)); }
+    [data-signature="delays"] { top: calc(573 * var(--u)); }
+    [data-signature="spectrum"] { top: calc(692 * var(--u)); }
+
+    .c60__focus { position: static; display: block; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+    #c60-focus { top: calc(826 * var(--u)); left: calc(433 * var(--u)); width: calc(388 * var(--u)); height: calc(60 * var(--u)); font-size: calc(32 * var(--u)); transform: none; }
+    .c60__topic { --size: 112; position: absolute; display: block; width: calc(222 * var(--u)); min-height: 0; font-size: max(11.6px, calc(24 * var(--u))); text-align: center; }
+    .c60__topic .c60__icon { margin: 0 auto calc(8 * var(--u)); }
+    .c60__topic--atom { top: calc(868 * var(--u)); left: calc(251 * var(--u)); }
+    .c60__topic--methods { top: calc(896 * var(--u)); left: calc(443 * var(--u)); }
+    .c60__topic--plasmon { top: calc(896 * var(--u)); left: calc(635 * var(--u)); }
+    .c60__topic--phenomena { top: calc(874 * var(--u)); left: calc(827 * var(--u)); }
+    :is(.c60__topic--atom, .c60__topic--methods) .c60__what,
+    .c60__topic--methods .c60__detail i { display: block; width: min-content; margin: 0 auto; }
+  }
+}
+
+/* Between the two layouts the words are large beside the drawing: the four topics move right and close up, so that none touches the ring */
+@container c60 (min-width: 470px) and (max-width: 559.9px) {
+  #main .kp.research-page .c60 {
+    .c60__topic { --size: 98; }
+    .c60__topic--atom { left: calc(282 * var(--u)); }
+    .c60__topic--methods { left: calc(470 * var(--u)); }
+    .c60__topic--plasmon { left: calc(650 * var(--u)); }
+    .c60__topic--phenomena { left: calc(828 * var(--u)); }
+    .c60__topic--phenomena .c60__what { display: block; width: min-content; margin: 0 auto; }
+  }
+}
+@container c60 (min-width: 470px) and (max-width: 500px) {
+  #main .kp.research-page .c60 .c60__topic { font-size: 10.7px; }
+}
+
+/* --- Small movements of the icons, only when they are used --- */
+@keyframes c60-hit { from { transform: scale(1.16); } to { transform: none; } }
+@keyframes c60-turn { to { transform: rotate(360deg); } }
+@keyframes c60-rise { from { transform: scaleY(.15); } to { transform: none; } }
+@keyframes c60-trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  #main .kp.research-page .c60 {
+    .is-hit .c60__icon { animation: c60-hit .5s ease-out; }
+    [aria-pressed="true"] .c60__hand { transform-origin: 0 6px; animation: c60-turn 1.4s ease-in-out; }
+    [aria-pressed="true"] .c60__peak { transform-origin: 0 25px; animation: c60-rise .9s ease-out; }
+    .c60__topic:is(:hover, :focus-visible) .c60__orbits { animation: c60-turn 6s linear infinite; }
+    .c60__topic:is(:hover, :focus-visible) .c60__trace { stroke-dasharray: 1; animation: c60-trace 1s ease-out; }
+  }
+}

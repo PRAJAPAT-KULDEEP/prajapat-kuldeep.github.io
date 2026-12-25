@@ -1,0 +1,158 @@
+/* The turnable β figure. Loaded only by _includes/beta-figure.html, so no other page changes. */
+.beta-figure {
+  --fig-field: var(--kp-paper);
+  --fig-text: var(--on-field);
+  --fig-mark: var(--on-field);
+  --thumb: 1.625rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0 0 2.2rem;
+  border: 1px solid var(--kp-rule);
+  background: var(--kp-paper);
+  color: var(--kp-ink);
+  font-family: var(--sans);
+  line-height: 1.5;
+}
+.kp section.beta-figure { padding: 0; }
+.beta-figure *, .beta-figure *::before, .beta-figure *::after { box-sizing: border-box; }
+
+/* Heading and formula */
+.beta-figure__head { padding: 1.1rem 1.1rem .9rem; }
+.kp .beta-figure__head h3 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.5rem;
+  font-weight: 520;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.beta-figure__formula { margin-top: .35rem; font-family: var(--serif); font-size: 1.1875rem; }
+.beta-figure__formula i { font-family: "KP Math", var(--serif); }
+
+/* The 3D view */
+.beta-figure__stage {
+  position: relative;
+  height: clamp(16.5rem, 74vw, 26rem);
+  max-height: max(14rem, 62vh); /* a phone held sideways still shows the slider */
+  overflow: hidden;
+  background: var(--fig-field);
+  color: var(--fig-text);
+  font-size: .875rem;
+  line-height: 1.2;
+  touch-action: pan-y pinch-zoom; /* a finger moving up or down still scrolls the page */
+  user-select: none;
+  -webkit-user-select: none;
+}
+.beta-figure.is-3d .beta-figure__stage { cursor: grab; }
+.beta-figure.is-3d .beta-figure__stage:active { cursor: grabbing; }
+.beta-figure__stage:focus-visible { outline: 3px solid var(--fig-text); outline-offset: -6px; }
+.beta-figure__stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.beta-figure__key { position: absolute; top: .8rem; right: .9rem; left: .9rem; display: flex; align-items: center; gap: .5rem; }
+.beta-figure__key::before { flex: none; width: 1.25rem; height: 3px; border-radius: 2px; background: var(--fig-mark); content: ""; }
+.beta-figure__hint { position: absolute; right: .9rem; bottom: .75rem; transition: opacity .3s; }
+.beta-figure__label { position: absolute; top: 0; left: 0; opacity: 0; transition: opacity .2s; pointer-events: none; white-space: nowrap; }
+.beta-figure.was-turned .beta-figure__hint,
+.beta-figure:not(.is-3d) .beta-figure__hint,
+.beta-figure:not(.is-3d) .beta-figure__label { opacity: 0; }
+
+/* The flat drawing: shown without scripts, without 3D graphics, and on paper */
+.beta-figure__flat { position: absolute; inset: 0; width: 100%; height: 100%; }
+.beta-figure__curve { fill: var(--heat-4); stroke: var(--fig-mark); }
+.beta-figure__axis { stroke: var(--on-field-soft); }
+.beta-figure__ring { stroke: var(--fig-mark); }
+.js .beta-figure:not(.is-flat) .beta-figure__flat { visibility: hidden; }
+.beta-figure.is-flat canvas, .beta-figure.is-flat [data-at="light"] { visibility: hidden; }
+.beta-figure.is-flat [data-at="polarization"], html.no-js .beta-figure [data-at="polarization"] { top: 78%; right: .9rem; left: auto; opacity: 1 !important; transform: none !important; }
+.beta-figure.is-flat [data-at="polarization"]::before, html.no-js .beta-figure [data-at="polarization"]::before { content: "↔ "; }
+
+/* The slider */
+.beta-figure__controls { padding: 1rem 1.1rem 0; }
+.beta-figure__top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.beta-figure__top label { margin: 0; color: inherit; font-size: 1rem; }
+.beta-figure__top output { font-family: var(--serif); font-size: 1.75rem; font-variant-numeric: lining-nums tabular-nums; line-height: 1; white-space: nowrap; }
+.beta-figure input[type="range"] {
+  --zero: calc(var(--thumb) / 2 + (100% - var(--thumb)) / 3);
+  --here: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--at, .8333));
+  display: block;
+  width: 100%;
+  height: 2.75rem;
+  margin: .15rem 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+  box-shadow: none;
+  background: linear-gradient(90deg,
+    var(--kp-muted) min(var(--zero), var(--here)),
+    var(--kp-accent) min(var(--zero), var(--here)) max(var(--zero), var(--here)),
+    var(--kp-muted) max(var(--zero), var(--here))) center / calc(100% - var(--thumb)) 4px no-repeat;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  touch-action: pan-y;
+}
+.beta-figure input[type="range"]::-webkit-slider-runnable-track { height: var(--thumb); background: none; }
+.beta-figure input[type="range"]::-moz-range-track { height: 4px; background: none; }
+.beta-figure input[type="range"]::-webkit-slider-thumb {
+  width: var(--thumb); height: var(--thumb); border: 3px solid var(--kp-paper); border-radius: 50%;
+  background: var(--kp-accent); box-shadow: 0 0 0 1px var(--kp-accent); -webkit-appearance: none;
+}
+.beta-figure input[type="range"]::-moz-range-thumb {
+  width: var(--thumb); height: var(--thumb); border: 3px solid var(--kp-paper); border-radius: 50%;
+  background: var(--kp-accent); box-shadow: 0 0 0 1px var(--kp-accent);
+}
+.beta-figure input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--kp-accent); outline-offset: 3px; }
+.beta-figure input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--kp-accent); outline-offset: 3px; }
+.beta-figure__ticks { position: relative; height: 2.75rem; margin-top: -.35rem; }
+.beta-figure__ticks button {
+  position: absolute;
+  top: 0;
+  left: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--p));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--kp-ink);
+  font: inherit;
+  font-size: .875rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.25;
+  transform: translateX(-50%);
+}
+.beta-figure__ticks button:first-child { left: 0; align-items: flex-start; transform: none; }
+.beta-figure__ticks button:last-child { right: 0; left: auto; align-items: flex-end; transform: none; }
+.beta-figure__ticks button:hover { color: var(--kp-accent); }
+.beta-figure__ticks span { color: var(--kp-muted); }
+html.no-js .beta-figure__controls { display: none; }
+
+/* What the shape says in numbers */
+.beta-figure__numbers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--kp-rule); font-size: .875rem; line-height: 1.35; }
+.beta-figure__numbers div { color: var(--kp-muted); }
+.beta-figure__numbers b { display: block; color: var(--kp-ink); font-size: 1rem; font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
+.beta-figure__note { padding: .9rem 1.1rem 1.15rem; border-top: 1px solid var(--kp-rule); color: var(--kp-muted); font-size: .875rem; line-height: 1.55; }
+
+@media (min-width: 60rem) {
+  .beta-figure { grid-template-columns: minmax(0, 1.8fr) minmax(20rem, 1fr); grid-template-rows: auto auto 1fr; }
+  .beta-figure__stage { grid-row: 1 / 4; grid-column: 1; height: auto; min-height: 30rem; max-height: none; font-size: 1rem; }
+  .beta-figure__head { padding: 1.6rem 1.6rem 1rem; }
+  .kp .beta-figure__head h3 { font-size: 1.9rem; }
+  .beta-figure__formula { font-size: 1.2rem; }
+  .beta-figure__controls { padding: .4rem 1.6rem 0; }
+  .beta-figure__note { align-self: end; margin: 0 1.6rem; padding: 1rem 0 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .beta-figure__hint, .beta-figure__label { transition: none; }
+}
+@media print {
+  .beta-figure canvas { display: none !important; }
+  .beta-figure [data-at="light"], .beta-figure__hint { display: none; }
+  .beta-figure [data-at="polarization"] { top: 78%; right: .9rem; left: auto; opacity: 1 !important; transform: none !important; }
+  .beta-figure [data-at="polarization"]::before { content: "↔ "; }
+  .beta-figure__stage { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .js .beta-figure:not(.is-flat) .beta-figure__flat { visibility: visible; }
+}

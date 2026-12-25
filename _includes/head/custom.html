@@ -23,6 +23,11 @@
 </script>
 {% endif %}
 
+{% if page.url == '/' or page.url == '/research/' %}
+<!-- Fonts of the homepage and the Research page, stored on this site -->
+<link rel="preload" href="{{ base_path }}/assets/fonts/kp-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ base_path }}/assets/fonts/kp-sans.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}
 <!-- Support for Academicons (v1.9.4, served from this site instead of a third-party CDN) -->
 <link rel="preload" href="{{ base_path }}/assets/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.min.css"></noscript>
@@ -38,8 +43,9 @@
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
 <link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
-<meta name="theme-color" content="#f3f6f5" media="(prefers-color-scheme: light)"/>
-<meta name="theme-color" content="#0b151e" media="(prefers-color-scheme: dark)"/>
+<meta name="theme-color" content="#fefefd"/>
+<!-- The dark version, if this visitor chose it with the sun button. Set before anything is drawn, so that no page flashes white at night. -->
+<script>try { if (localStorage.getItem('theme') === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); document.querySelector('meta[name="theme-color"]').content = '#1f1d1b'; } } catch (e) {}</script>
 
 
 {% if page.math %}

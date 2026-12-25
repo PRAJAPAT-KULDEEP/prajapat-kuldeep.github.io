@@ -1,0 +1,34 @@
+<link rel="stylesheet" href="{{ base_path }}/assets/css/beta-figure.css">
+<section class="beta-figure" aria-labelledby="beta-figure-title">
+<div class="beta-figure__head">
+<h3 id="beta-figure-title">Differential cross section (DCS)</h3>
+<div class="beta-figure__formula">d<i>σ</i>/dΩ = (<i>σ</i>/4π) [1 + <i>β</i> P₂(cos <i>θ</i>)]</div>
+</div>
+<div class="beta-figure__stage" role="group" aria-label="The shape 1 + β P₂(cos θ) for β = 1.50">
+<svg class="beta-figure__flat" viewBox="-360 -190 720 380" aria-hidden="true" focusable="false">
+<path class="beta-figure__curve" stroke-width="3" stroke-linejoin="round" d="M250 0L249 13L246 26L241 38L235 50L227 61L217 71L206 79L194 87L181 92L168 97L154 100L139 101L125 101L111 100L97 97L84 93L72 89L60 83L50 77L41 70L32 64L25 57L19 50L14 44L10 39L7 34L5 30L3 27L1 26L0 25L-1 26L-3 27L-5 30L-7 34L-10 39L-14 44L-19 50L-25 57L-32 64L-41 70L-50 77L-60 83L-72 89L-84 93L-97 97L-111 100L-125 101L-139 101L-154 100L-168 97L-181 92L-194 87L-206 79L-217 71L-227 61L-235 50L-241 38L-246 26L-249 13L-250 0L-249 -13L-246 -26L-241 -38L-235 -50L-227 -61L-217 -71L-206 -79L-194 -87L-181 -92L-168 -97L-154 -100L-139 -101L-125 -101L-111 -100L-97 -97L-84 -93L-72 -89L-60 -83L-50 -77L-41 -70L-32 -64L-25 -57L-19 -50L-14 -44L-10 -39L-7 -34L-5 -30L-3 -27L-1 -26L0 -25L1 -26L3 -27L5 -30L7 -34L10 -39L14 -44L19 -50L25 -57L32 -64L41 -70L50 -77L60 -83L72 -89L84 -93L97 -97L111 -100L125 -101L139 -101L154 -100L168 -97L181 -92L194 -87L206 -79L217 -71L227 -61L235 -50L241 -38L246 -26L249 -13Z"/>
+<path class="beta-figure__axis" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-335 0H335M-321-9-335 0-321 9M321-9 335 0 321 9"/>
+<path class="beta-figure__ring" fill="none" stroke-width="9" stroke-linecap="round" d="M57.7-81.6h0M57.7 81.6h0M-57.7-81.6h0M-57.7 81.6h0"/>
+</svg>
+<div class="beta-figure__key">Magic angle, 54.7°: same for every β</div>
+<span class="beta-figure__label" data-at="polarization">Polarization</span>
+<span class="beta-figure__label" data-at="light">Light</span>
+<span class="beta-figure__hint">Drag to turn</span>
+</div>
+<div class="beta-figure__controls">
+<div class="beta-figure__top"><label for="beta-value">Dipole anisotropy parameter β</label><output for="beta-value" aria-hidden="true">1.50</output></div>
+<input id="beta-value" type="range" min="-1" max="2" step="0.01" value="1.5" autocomplete="off">
+<div class="beta-figure__ticks" role="group" aria-label="Set β">
+<button type="button" data-beta="-1" style="--p:0">−1 <span>across</span></button>
+<button type="button" data-beta="0" style="--p:.3333">0 <span>isotropic</span></button>
+<button type="button" data-beta="1" style="--p:.6667">1</button>
+<button type="button" data-beta="2" style="--p:1">2 <span>along</span></button>
+</div>
+<div class="beta-figure__numbers">
+<div>Along, <i>θ</i> = 0° <b><span data-show="along">2.50</span> × average</b></div>
+<div>Across, <i>θ</i> = 90° <b><span data-show="across">0.25</span> × average</b></div>
+</div>
+</div>
+<div class="beta-figure__note">The surface is the photoelectron angular distribution: the farther out it reaches and the stronger its colour, the more electrons leave in that direction. <i>θ</i> is measured from the light’s polarization. Valid for randomly oriented clusters and fullerenes ionized by one photon of linearly polarized light, in the dipole approximation.</div>
+</section>
+<script defer src="{{ base_path }}/assets/js/beta-figure.js" data-library="{{ base_path }}/assets/js/three-beta-figure.min.js"></script>
