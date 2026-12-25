@@ -1,6 +1,7 @@
 ---
 permalink: /vlog/
 layout: splash
+look: rose
 title: "Vlog"
 description: "Research-life videos and science communication by Kuldeep Prajapat."
 redirect_from:
@@ -15,11 +16,14 @@ last_modified_at: 2026-11-01
 
 <div class="kp" markdown="1">
 
+<header class="page-top" markdown="1">
 <p class="eyebrow page-eyebrow">FIELD NOTES / SCIENCE AND RESEARCH LIFE</p>
 
 # Vlog
 
 A space for research-life videos, scientific explanations, conference experiences, and educational content.
+
+</header>
 
 {% assign vlog_posts = site.categories.vlog | sort: "date" | reverse %}
 {% if vlog_posts and vlog_posts.size > 0 %}

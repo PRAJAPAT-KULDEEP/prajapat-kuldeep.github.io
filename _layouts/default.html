@@ -11,7 +11,8 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  {% comment %} "look" in a page's front matter gives it the new design with that colour at the top: pearl, sage, butter or rose (_sass/_pages.scss) {% endcomment %}
+  {% if page.look %}<body class="look look--{{ page.look }} look-{{ page.title | slugify | truncate: 40, '' }}">{% else %}<body>{% endif %}
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

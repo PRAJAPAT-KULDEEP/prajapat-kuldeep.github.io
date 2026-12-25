@@ -9,27 +9,39 @@
   date: "14–18 November 2026"
   photos:
     - image: "/images/quantumpeek-2026/DSC05492.JPG"
+      width: 1600
+      height: 1069
       alt: "Quantum Peeks 2026 at IIT Mandi"
       caption: "A moment from Quantum Peeks 2026 at IIT Mandi."
     - image: "/images/quantumpeek-2026/DSC07138.JPG"
+      width: 1600
+      height: 1069
       alt: "Kuldeep Prajapat with the IIT Mandi organising committee at Quantum Peeks 2026"
       caption: "With the IIT Mandi organising committee, led by Dr. Arko Roy (centre-left, near me) and Hari Varma R."
     - image: "/images/quantumpeek-2026/DSC06418.JPG"
+      width: 1600
+      height: 1069
       alt: "Kuldeep Prajapat with Prof. Dr. Stephan Fritzsche at Quantum Peeks 2026"
       caption: "With Prof. Dr. Stephan Fritzsche, a theoretical physicist at the Helmholtz Institute Jena and head of its Theory Group. His research spans relativistic quantum dynamics, correlated quantum systems, atomic structure, and light–matter interactions in strong fields."
       profile_url: "https://www.acp.uni-jena.de/140/relativistic-quantum-dynamics"
       profile_label: "Stephan Fritzsche’s profile at the University of Jena"
     - image: "/images/quantumpeek-2026/pc_Deshmukh_Stephan_FRITZSCHE_kuldeep_prajapat.jpg"
+      width: 922
+      height: 1280
       alt: "Kuldeep Prajapat with Prof. P. C. Deshmukh (left) and Prof. Dr. Stephan Fritzsche at Quantum Peeks 2026"
       caption: "With Prof. P. C. Deshmukh (left) and Prof. Dr. Stephan Fritzsche. Prof. Deshmukh is an ANRF Prime Minister Professor at the Central University of Kerala and a theoretical atomic physicist whose research includes relativistic many-body studies of attosecond dynamics in atomic photoionization. He has been guiding me and our group, and it is always a pleasure to meet him."
       profile_url: "https://schools.cukerala.ac.in/Dept/Faculty_Preview?Id=194"
       profile_label: "P. C. Deshmukh’s profile at the Central University of Kerala"
     - image: "/images/quantumpeek-2026/DSC09071.JPG"
+      width: 1600
+      height: 1067
       alt: "Kuldeep Prajapat with Dr. Himanshu Singhal of RRCAT at Quantum Peeks 2026"
       caption: "With Dr. Himanshu Singhal, a Scientific Officer in the Laser Plasma Division at RRCAT. We had a very engaging discussion about the practical costs and requirements of setting up a high-harmonic generation (HHG) facility; it was a pleasure meeting him."
       profile_url: "https://www.rrcat.gov.in/technology/laser/lpd/staff.html"
       profile_label: "Himanshu Singhal’s staff profile at RRCAT"
     - image: "/images/quantumpeek-2026/DSC06236.JPG"
+      width: 1600
+      height: 1069
       alt: "Prashar Lake in Himachal Pradesh during the Quantum Peeks 2026 excursion"
       caption: "An excursion to Prashar Lake, a sacred high-altitude lake associated with Rishi Prashar and known for its floating island and pagoda-style temple."
 - title: "WUFXS 2026: The 2026 International Workshop on UltraFast X-Ray Science"

@@ -1,5 +1,6 @@
 ---
-layout: archive
+layout: sheet
+look: pearl
 title: "CV"
 permalink: /cv/
 description: "Academic CV of Kuldeep Prajapat, Ph.D. scholar in theoretical and computational AMO physics at IIT Mandi."

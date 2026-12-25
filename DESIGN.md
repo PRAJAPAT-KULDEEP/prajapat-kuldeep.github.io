@@ -17,12 +17,12 @@ All colours are in one file, `_sass/_colours.scss`. Change a value there and the
 
 | Name | Light | Dark | Where it goes |
 |---|---|---|---|
-| Pearl | `#efece8` | `#282523` | Top of the homepage |
-| Sage | `#d2e1c6` | `#303e2b` | Top of the Research page, ball round the photo, topics 1, 4, 7, 10 |
+| Pearl | `#efece8` | `#282523` | Top of the homepage, CV and Gallery |
+| Sage | `#d2e1c6` | `#303e2b` | Top of the Research and Contact pages, ball round the photo, topics 1, 4, 7, 10 |
 | Sage ink | `#24552d` | `#b6d8ab` | Numbers, lines and small words on sage |
-| Butter | `#faecae` | `#4a3d1f` | Ring round the photo, methods band, topics 2, 5, 8 |
+| Butter | `#faecae` | `#4a3d1f` | Top of Publications, ring round the photo, methods band, topics 2, 5, 8 |
 | Butter ink | `#774c03` | `#e8d38f` | Numbers, lines and small words on butter |
-| Rose | `#fad5d9` | `#542d35` | Entanglement band on the homepage, topics 3, 6, 9 |
+| Rose | `#fad5d9` | `#542d35` | Top of the Vlog and its articles, entanglement band on the homepage, topics 3, 6, 9 |
 | Rose ink | `#8d1c43` | `#f8b8c3` | Numbers, lines and small words on rose |
 | Wine red | `#911342` | `#faaabb` | Links and thin lines |
 | Buttons | `#911342` | `#b02655` | White text on it |
@@ -44,7 +44,10 @@ All colours are in one file, `_sass/_colours.scss`. Change a value there and the
 |---|---|---|---|
 | Name on the homepage | KP Serif, weight 300 | 97 px | 171 px |
 | Page title on Research | KP Serif 300 | 49 px | 82 px |
+| Page title on the other pages | KP Serif 300 | 60 px | 144 px |
+| Title of a Vlog article | KP Serif 300 | 43 px | 90 px |
 | Section heading | KP Serif 350 | 36 px | 58 px |
+| Section heading on the other pages | KP Serif 350 | 28 to 36 px | 32 to 54 px |
 | Card heading | KP Serif 400 | 24 to 28 px | 27 to 45 px |
 | Big number (01, 02) | KP Serif 300 | 56 px | 63 to 90 px |
 | Text | KP Sans 400 | 17 px | 19 px |
@@ -53,7 +56,7 @@ All colours are in one file, `_sass/_colours.scss`. Change a value there and the
 
 - KP Serif is Source Serif 4 and KP Sans is Source Sans 3, cut down to the letters the site needs. KP Math (Source Serif 4 italic) is for symbols in formulas. A letter or symbol that is missing falls back to another font, so check new ones on the page.
 - Text runs from the left edge, never justified and never split with hyphens.
-- The homepage and the Research page use these fonts. The other pages still have the older ones.
+- The homepage, Research, Publications, CV, Vlog, Contact and Gallery use these fonts. News and highlights, the tag lists, the search and the error page still have the older ones.
 
 ## Shapes and space
 
@@ -61,6 +64,20 @@ All colours are in one file, `_sass/_colours.scss`. Change a value there and the
 - A card is a flat light colour with a 4 px line of its ink on top. No shadow, no frame, no card inside a card.
 - Coloured bands run from edge to edge. The text inside stays in one column, at most 77.5 rem wide, with 1.25 rem at the sides on phones, 2.5 rem on tablets and 3 rem on large screens.
 - Between sections: 4 rem on phones, 5 rem on tablets, 6.5 rem on large screens. (1 rem is 16 px on phones and 18 px on tablets and larger screens.)
+
+## Publications, CV, Vlog, Contact and Gallery
+
+One line at the top of a page's file gives it this design and the colour of its top: `look: pearl`, `sage`, `butter` or `rose`. All styles are in `_sass/_pages.scss`.
+
+| Page | Layout | How it is built |
+|---|---|---|
+| Publications, CV | `sheet` | Each `##` heading becomes a section: heading on the left, entries on the right, one below the other on phones. The bold first line of an entry becomes its title. New entries need nothing special |
+| Vlog articles | `article` | Set for every post in `_config.yml`. One column of text, at most about 75 letters wide |
+| Vlog, Contact, Gallery | `splash` | The page's file holds the top (`page-top`) and the cards |
+
+- In the CV, the three lists of research interests, current directions and methods stand side by side as cards.
+- The Gallery's first photo runs over both columns when a conference has four photos or more. Give every new photo its `width` and `height` in `_data/gallery.yml`, so that the page doesn't jump while photos load.
+- Printed, the CV and Publications are plain lists on white paper, without colours or menus.
 
 ## Moving parts
 
@@ -85,6 +102,7 @@ All colours are in one file, `_sass/_colours.scss`. Change a value there and the
 | A colour | `_sass/_colours.scss` |
 | The homepage's layout | `_sass/_home.scss` |
 | The Research page's layout | `_sass/_research.scss` |
+| The layout of Publications, CV, Vlog, Contact and Gallery | `_sass/_pages.scss`, `_layouts/sheet.html`, `_layouts/article.html` |
 | Tab icon, picture in shared links | `images/favicon*`, `images/site-preview.svg` and `.png` |
 
 To take something out again: delete the "home" line in `assets/css/main.scss` for the homepage design, or the `scroll-story.html` line in `_pages/research.md` for the story. For anything else, revert its change on GitHub.
