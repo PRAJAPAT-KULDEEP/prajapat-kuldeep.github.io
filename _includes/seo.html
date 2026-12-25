@@ -105,7 +105,7 @@ Relative filenames resolve from /images/, and paths already containing a slash r
 <meta property="og:url" content="{{ canonical_url }}">
 {% if seo_image_abs %}
   <meta property="og:image" content="{{ seo_image_abs }}">
-  <meta property="og:image:alt" content="Academic website of Kuldeep Prajapat, researching photoionization and ultrafast dynamics in atomic clusters and fullerenes">
+  <meta property="og:image:alt" content="{{ page.social_image_alt | default: "Academic website of Kuldeep Prajapat, researching photoionization and ultrafast dynamics in atomic clusters and fullerenes" | escape }}">
   {% if seo_image_abs contains ".png" %}
     <meta property="og:image:type" content="image/png">
   {% elsif seo_image_abs contains ".jpg" or seo_image_abs contains ".jpeg" %}

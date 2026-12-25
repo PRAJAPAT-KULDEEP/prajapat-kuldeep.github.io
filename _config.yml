@@ -149,7 +149,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/images/site-preview.png" # Site-styled default social preview (PNG: LinkedIn, WhatsApp and X don't show SVG); override per page with social_image. Source: images/site-preview.svg
+og_image                 : "/images/share-home.jpg" # Site-styled default social preview (JPG or PNG: LinkedIn, WhatsApp and X don't show SVG); override per page with social_image. Source: scripts/share-pictures/share.html
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles

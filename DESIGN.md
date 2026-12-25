@@ -104,7 +104,9 @@ One line at the top of a page's file gives it this design and the colour of its 
 | The homepage's layout | `_sass/_home.scss` |
 | The Research page's layout | `_sass/_research.scss` |
 | The layout of News, Publications, CV, Vlog, Contact and Gallery | `_sass/_pages.scss`, `_layouts/sheet.html`, `_layouts/article.html` |
-| Tab icon, picture in shared links | `images/favicon*`, `images/site-preview.svg` and `.png` |
+| Tab icon | `images/favicon*` |
+| Picture in shared links | `scripts/share-pictures/share.html`, saved as `images/share-home.jpg`, `share-research.jpg`, `share-atomic-cluster.jpg`. A page chooses its own with `social_image:` and `social_image_alt:` |
+| What AI tools are told about the website | `llms.txt`. Update it when a paper is published or a page is added |
 
 To take something out again: delete the "home" line in `assets/css/main.scss` for the homepage design, or the `scroll-story.html` line in `_pages/research.md` for the story. For anything else, revert its change on GitHub.
 
