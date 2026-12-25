@@ -4,7 +4,7 @@ layout: splash
 look: pearl
 title: "News and highlights"
 description: "News and highlights from Kuldeep Prajapat at IIT Mandi, including the 2026 publication on single-electron photoexcitation ICD resonances riding with plasmons in Na20@C240."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-25
 ---
 
 <div class="kp" markdown="1">
