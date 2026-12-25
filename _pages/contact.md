@@ -1,6 +1,7 @@
 ---
 permalink: /contact/
 layout: splash
+look: sage
 title: "Contact"
 description: "Contact Kuldeep Prajapat (IIT Mandi) for academic correspondence, research discussions and scientific collaboration."
 redirect_from:
@@ -11,9 +12,13 @@ last_modified_at: 2026-11-01
 
 <div class="kp" markdown="1">
 
+<header class="page-top" markdown="1">
+
 # Connect and Collaborate
 
 For academic correspondence, research discussions, and scientific collaboration, I prefer direct email correspondence. Professional and academic profiles are also linked below. Research collaboration and science communication enquiries are welcome.
+
+</header>
 
 <ul class="contact-profile-links">
 <li><i class="fas fa-university" aria-hidden="true"></i> Affiliation: IIT Mandi, India</li>

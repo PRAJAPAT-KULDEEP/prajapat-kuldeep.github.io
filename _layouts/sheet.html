@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% comment %} Publications and CV: a coloured top with the page's name, then one part for every "##" heading of the page.
+The words stay in _pages/publications.html and _pages/cv.md. Look: _sass/_pages.scss {% endcomment %}
+{% comment %} the line break after an entry's bold title gets a class, so that the title can stand on its own line in the heading font {% endcomment %}
+{% assign parts = content | replace: '</strong><br', '</strong><br class="after-title"' | split: '<h2' %}
+<div id="main" role="main">
+  <div class="page-top page-top--person">
+    <h1 class="page__title">{{ page.title }}</h1>
+    {% unless content contains '<h2' %}{% assign lead = content %}{% else %}{% assign lead = parts[0] | replace: ' class="after-title"', '' %}{% endunless %}
+    {% assign lead_text = lead | strip_html | strip %}
+    {% if lead_text != '' %}<div class="page-top__lead">{{ lead }}</div>{% endif %}
+    {% include sidebar.html %}
+  </div>
+  <div class="page__content sheet">
+    {% if parts.size > 1 %}{% for part in parts offset: 1 %}
+    {% assign bits = part | split: '</h2>' %}
+    <section class="part">
+      <h2{{ bits[0] }}</h2>
+      <div class="part__body">{{ bits[1] }}</div>
+    </section>
+    {% endfor %}{% endif %}
+  </div>
+</div>

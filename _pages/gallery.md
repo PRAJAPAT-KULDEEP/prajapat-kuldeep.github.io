@@ -1,6 +1,7 @@
 ---
 permalink: /gallery/
 layout: splash
+look: pearl
 title: "Gallery"
 description: "Academic and research gallery of Kuldeep Prajapat."
 last_modified_at: 2026-11-01
@@ -10,11 +11,14 @@ redirect_from:
 
 <div class="kp" markdown="1">
 
+<header class="page-top" markdown="1">
 <p class="eyebrow page-eyebrow">VISUAL ARCHIVE / ACADEMIC LIFE AND RESEARCH</p>
 
 # Gallery
 
 A visual record of conferences, workshops, and research activities.
+
+</header>
 
 {% assign gallery_sections = site.data.gallery %}
 {% for section in gallery_sections %}

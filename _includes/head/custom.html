@@ -23,8 +23,8 @@
 </script>
 {% endif %}
 
-{% if page.url == '/' or page.url == '/research/' %}
-<!-- Fonts of the homepage and the Research page, stored on this site -->
+{% if page.url == '/' or page.url == '/research/' or page.look %}
+<!-- Fonts of the new design, stored on this site -->
 <link rel="preload" href="{{ base_path }}/assets/fonts/kp-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ base_path }}/assets/fonts/kp-sans.woff2" as="font" type="font/woff2" crossorigin>
 {% endif %}
