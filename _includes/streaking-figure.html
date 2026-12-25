@@ -1,0 +1,42 @@
+<link rel="stylesheet" href="{{ base_path }}/assets/css/streaking-figure.css">
+<section class="streaking-figure" aria-labelledby="streaking-figure-title">
+<div class="streaking-figure__head">
+<h3 id="streaking-figure-title">Attosecond streaking time delay</h3>
+<div class="streaking-figure__formula"><i>p</i>(<i>τ</i>) = <i>p</i>₀ − <i>A</i>(<i>τ</i> + <i>t</i><sub>S</sub>)</div>
+</div>
+<div class="streaking-figure__stage" role="group" aria-label="Streaking trace for a delay of 150 as">
+<svg class="streaking-figure__flat" viewBox="-450 -225 820 465" aria-hidden="true" focusable="false">
+<defs><clipPath id="streaking-frame"><path d="M-320-176H320V176H-320Z"/></clipPath><path id="streaking-still" d="M-352 -41L-339 -46L-326 -49L-314 -50L-301 -49L-288 -46L-275 -40L-262 -32L-250 -22L-237 -10L-224 2L-211 14L-198 26L-186 38L-173 49L-160 58L-147 66L-134 72L-122 76L-109 78L-96 77L-83 75L-70 70L-58 63L-45 54L-32 44L-19 32L-6 19L6 5L19 -9L32 -22L45 -35L58 -46L70 -54L83 -61L96 -64L109 -65L122 -62L134 -57L147 -49L160 -40L173 -28L186 -16L198 -3L211 10L224 22L237 33L250 43L262 51L275 58L288 63L301 66L314 67L326 66L339 63L352 59"/><path id="streaking-trace" class="streaking-figure__band" d="M-352 -49L-339 -50L-326 -50L-314 -46L-301 -40L-288 -33L-275 -23L-262 -12L-250 0L-237 12L-224 25L-211 37L-198 48L-186 57L-173 65L-160 71L-147 75L-134 77L-122 77L-109 75L-96 70L-83 64L-70 55L-58 45L-45 33L-32 20L-19 7L-6 -7L6 -21L19 -33L32 -44L45 -53L58 -60L70 -64L83 -65L96 -63L109 -58L122 -50L134 -41L147 -30L160 -18L173 -5L186 8L198 20L211 32L224 42L237 50L250 57L262 62L275 66L288 67L301 66L314 64L326 60L339 54L352 47"/></defs>
+<path class="streaking-figure__ground" d="M-320-176H320V176H-320Z"/>
+<g fill="none" clip-path="url(#streaking-frame)">
+<g class="streaking-figure__slope" stroke-width="66"><use href="#streaking-trace"/></g>
+<g class="streaking-figure__ridge" stroke-width="28"><use href="#streaking-trace"/></g>
+<g class="streaking-figure__line" stroke-width="4"><use href="#streaking-trace"/></g>
+<g class="streaking-figure__edge" stroke-width="8"><use href="#streaking-still"/></g>
+<g class="streaking-figure__still" stroke-width="4"><use href="#streaking-still"/></g>
+</g>
+<g text-anchor="middle"><text x="-320" y="212">−2</text><text x="-160" y="212">−1</text><text x="0" y="212">0</text><text x="160" y="212">1</text><text x="314" y="212">2 fs</text></g>
+<g text-anchor="end"><text x="-332" y="140">10</text><text x="-332" y="22">20</text><text x="-332" y="-96">30 eV</text></g>
+</svg>
+<div class="streaking-figure__key"><span>No delay</span><span class="streaking-figure__moved">150 as later</span></div>
+<button type="button" class="streaking-figure__above">See from above</button>
+<span class="streaking-figure__hint">Drag to turn</span>
+</div>
+<div class="streaking-figure__controls">
+<div class="streaking-figure__top"><label for="streaking-value">Streaking time delay <i>t</i><sub>S</sub></label><output for="streaking-value" aria-hidden="true">150 as</output></div>
+<input id="streaking-value" type="range" min="-300" max="300" step="5" value="150" autocomplete="off">
+<div class="streaking-figure__ticks" role="group" aria-label="Set the delay in attoseconds">
+<button type="button" data-delay="-300" style="--p:0">−300 <span>earlier</span></button>
+<button type="button" data-delay="-150" style="--p:.25">−150</button>
+<button type="button" data-delay="0" style="--p:.5">0 <span>no delay</span></button>
+<button type="button" data-delay="150" style="--p:.75">150</button>
+<button type="button" data-delay="300" style="--p:1">300 <span>later</span></button>
+</div>
+<div class="streaking-figure__numbers">
+<div>Of one laser cycle <b><span data-show="share">5.6</span> %</b></div>
+<div>Energy shift at <i>τ</i> = 0 <b><span data-show="shift">+2.2</span> eV</b></div>
+</div>
+</div>
+<div class="streaking-figure__note">The higher the surface and the stronger its colour, the more electrons arrive with that energy. An electron that leaves later meets a later part of the laser field, so its whole trace slides towards smaller <i>τ</i>. A measured <i>t</i><sub>S</sub> adds up the Wigner–Smith (EWS) delay, the Coulomb–laser coupling (CLC) and, in C₆₀, the induced near field. Strong-field model with settings close to the C₆₀ experiment of <a href="https://doi.org/10.1126/sciadv.ads0494">Biswas et al. (2025)</a>: 20 eV electrons, a 300 as XUV pulse and a 5 fs, 800 nm laser at 4 × 10¹² W/cm².</div>
+</section>
+<script defer src="{{ base_path }}/assets/js/streaking-figure.js" data-library="{{ base_path }}/assets/js/three-beta-figure.min.js"></script>

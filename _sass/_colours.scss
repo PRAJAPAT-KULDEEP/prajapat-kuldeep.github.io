@@ -1,0 +1,259 @@
+/* ==========================================================================
+   COLOURS OF THE WHOLE SITE, IN ONE PLACE
+   Light, and without any blue: pearl grey, sage green, butter yellow and rose,
+   with one strong colour, wine red, for buttons, links and thin lines only.
+   Each light colour has an "ink": a deep tone of the same colour for the
+   numbers, lines and small words that stand on it. Every pair of text and
+   ground reaches a contrast of at least 5 : 1.
+   This file comes last, so its values win over the older ones in _custom.scss.
+   To change a colour everywhere, change it here: the live drawing and both 3D
+   figures read it too. To go back to the old colours, revert the pull request.
+   ========================================================================== */
+@mixin light-colours {
+  /* the four colours, and the strong one */
+  --pearl: #efece8;
+  --sage: #d2e1c6;
+  --sage-ink: #24552d;
+  --butter: #faecae;
+  --butter-ink: #774c03;
+  --rose: #fad5d9;
+  --rose-ink: #8d1c43;
+  --wine: #911342;
+
+  /* paper and ink */
+  --kp-page: #f9f8f6;
+  --kp-paper: #fefefd;
+  --kp-ink: #201d1c;
+  --kp-muted: #565352;
+  --kp-rule: #dad5cd;
+  --kp-code-bg: #f1eeea;
+  --text-soft: #565352;
+
+  /* links and buttons */
+  --kp-link: var(--wine);
+  --kp-accent: var(--wine);
+  --link-hover: #6a052d;
+  --spark: var(--wine);
+  --spark-hover: #6a052d;
+  --on-spark: #ffffff;
+
+  /* the first screen of a page and what stands on it */
+  --field: var(--pearl);
+  --field-deep: #fbfbfa;
+  --field-soft: #d2cbbf;
+  --on-field: #231c1a;
+  --on-field-soft: #433b39;
+  --field-label: var(--wine);
+  --ball: var(--sage);
+  --ring: var(--butter);
+
+  /* ten topics take turns in the three light colours: side by side or one below the other, two never match */
+  --kp-c1: var(--sage-ink);
+  --kp-c2: var(--butter-ink);
+  --kp-c3: var(--rose-ink);
+  --kp-c4: var(--sage-ink);
+  --kp-c5: var(--butter-ink);
+  --kp-c6: var(--rose-ink);
+  --kp-c7: var(--sage-ink);
+  --kp-c8: var(--butter-ink);
+  --kp-c9: var(--rose-ink);
+  --kp-c10: var(--sage-ink);
+  --kp-s1: var(--sage);
+  --kp-s2: var(--butter);
+  --kp-s3: var(--rose);
+  --kp-s4: var(--sage);
+  --kp-s5: var(--butter);
+  --kp-s6: var(--rose);
+  --kp-s7: var(--sage);
+  --kp-s8: var(--butter);
+  --kp-s9: var(--rose);
+  --kp-s10: var(--sage);
+  --kp-spectrum: linear-gradient(90deg, #911342 0% 25%, #f58e9f 25% 50%, #d4be57 50% 75%, #89b45e 75% 100%);
+
+  /* how many electrons, in both 3D figures: from few to many. By day the strong end is dark, by night it is bright. */
+  --heat-1: #f6f3e2;
+  --heat-2: #f3d3ad;
+  --heat-3: #eba375;
+  --heat-4: #d46b4d;
+  --heat-5: #a23c41;
+  --heat-6: #5b1b2e;
+  --trace-moved: #ffd95c; /* the delayed trace, a thin line on the strong end */
+  --still-ground: #f9f8f6; /* behind still pictures, which are drawn for the light theme */
+
+  /* light in the live drawing */
+  --glow-far: #f7fcf4;
+  --glow-near: #f9fdf6;
+  --glow-white: #ffffff;
+
+  /* the four measurable signatures */
+  --sign-angles: #774c03;
+  --sign-beta: #b32517;
+  --sign-delays: #1d5b2b;
+  --sign-spectrum: #8a235e;
+
+  /* names used by the older parts of the site */
+  --kp-navy: var(--field);
+  --kp-navy-soft: var(--field-soft);
+  --kp-cyan: var(--field-label);
+  --global-bg-color: var(--kp-page);
+  --global-text-color: var(--kp-ink);
+  --global-text-color-light: var(--kp-muted);
+  --global-base-color: var(--kp-link);
+  --global-link-color: var(--kp-link);
+  --global-link-color-hover: var(--link-hover);
+  --global-link-color-visited: var(--rose-ink);
+  --global-masthead-link-color: var(--kp-ink);
+  --global-masthead-link-color-hover: var(--kp-link);
+  --global-border-color: var(--kp-rule);
+  --global-dark-border-color: #b9b2a8;
+  --global-footer-bg-color: #efece8;
+}
+:root { @include light-colours; }
+/* The same colours by night: the grounds go dark, the inks go light */
+html[data-theme="dark"] {
+  --pearl: #282523;
+  --sage: #303e2b;
+  --sage-ink: #b6d8ab;
+  --butter: #4a3d1f;
+  --butter-ink: #e8d38f;
+  --rose: #542d35;
+  --rose-ink: #f8b8c3;
+  --wine: #faaabb;
+
+  --kp-page: #131210;
+  --kp-paper: #1f1d1b;
+  --kp-ink: #efece8;
+  --kp-muted: #bab5af;
+  --kp-rule: #3f3b38;
+  --kp-code-bg: #2c2927;
+  --text-soft: #bab5af;
+
+  --link-hover: #fdd1d8;
+  --spark: #b02655;
+  --spark-hover: #c83f69;
+
+  --field-deep: #191715;
+  --field-soft: #403b37;
+  --on-field: #efece8;
+  --on-field-soft: #cfcac4;
+  --ball: #405238;
+  --ring: #887235;
+
+  --heat-1: #550c27;
+  --heat-2: #911735;
+  --heat-3: #ca382f;
+  --heat-4: #f26f27;
+  --heat-5: #ffb348;
+  --heat-6: #fbefc2;
+  --trace-moved: #1f1d1b;
+
+  --glow-far: #c8567a;
+  --glow-near: #f8b8c3;
+  --glow-white: #fdeef0;
+
+  --sign-angles: #e8d38f;
+  --sign-beta: #ff8f72;
+  --sign-delays: #a9d39a;
+  --sign-spectrum: #e6a3d0;
+
+  /* said again here, because the older dark theme in _custom.scss names its own values for them */
+  --kp-link: var(--wine);
+  --kp-accent: var(--wine);
+  --kp-c1: var(--sage-ink);
+  --kp-c2: var(--butter-ink);
+  --kp-c3: var(--rose-ink);
+  --kp-c4: var(--sage-ink);
+  --kp-c5: var(--butter-ink);
+  --kp-c6: var(--rose-ink);
+  --kp-c7: var(--sage-ink);
+  --kp-c8: var(--butter-ink);
+  --kp-c9: var(--rose-ink);
+  --kp-c10: var(--sage-ink);
+  --kp-s1: var(--sage);
+  --kp-s2: var(--butter);
+  --kp-s3: var(--rose);
+  --kp-s4: var(--sage);
+  --kp-s5: var(--butter);
+  --kp-s6: var(--rose);
+  --kp-s7: var(--sage);
+  --kp-s8: var(--butter);
+  --kp-s9: var(--rose);
+  --kp-s10: var(--sage);
+  --kp-navy: var(--field);
+  --kp-navy-soft: var(--field-soft);
+  --kp-cyan: var(--field-label);
+  --global-bg-color: var(--kp-page);
+  --global-text-color: var(--kp-ink);
+  --global-text-color-light: var(--kp-muted);
+  --global-base-color: #b02655; /* buttons with white text */
+  --global-link-color: var(--kp-link);
+  --global-link-color-hover: var(--link-hover);
+  --global-link-color-visited: var(--rose-ink);
+  --global-masthead-link-color: var(--kp-ink);
+  --global-masthead-link-color-hover: var(--kp-link);
+  --global-border-color: var(--kp-rule);
+  --global-dark-border-color: #6a625c;
+  --global-footer-bg-color: #0f0e0c;
+}
+
+/* The Research page has the same four colours, with sage at the top and butter where the homepage has rose */
+@mixin light-research-page {
+  --field: var(--sage);
+  --field-deep: #f9fcf7;
+  --field-soft: #b0c3a0;
+  --on-field: #102918;
+  --on-field-soft: #314937;
+  --ball: var(--butter);
+  --ring: var(--rose);
+}
+.kp.research-page { @include light-research-page; }
+html[data-theme="dark"] .kp.research-page {
+  --field-deep: #131b10;
+  --field-soft: #475840;
+  --on-field: #ecf2e8;
+  --on-field-soft: #c8d3c1;
+}
+/* On paper, always the light colours */
+@media print {
+  html[data-theme="dark"] { @include light-colours; }
+  html[data-theme="dark"] .kp.research-page { @include light-research-page; }
+}
+
+/* --- Older parts of the site that named a blue directly -------------------- */
+.kp :is(.section-kicker, .page-eyebrow), .kp .section-heading .section-kicker { color: var(--kp-link); }
+.kp > section.kp-section:nth-of-type(odd) { background: color-mix(in srgb, var(--sage) 50%, var(--kp-page)); }
+.kp > section.kp-section:nth-of-type(even) { background: color-mix(in srgb, var(--butter) 50%, var(--kp-page)); }
+.kp > section.kp-section:nth-of-type(3n) { background: color-mix(in srgb, var(--rose) 50%, var(--kp-page)); }
+html[data-theme="dark"] .kp > section.kp-section:nth-of-type(odd) { background: color-mix(in srgb, var(--sage) 50%, var(--kp-page)); }
+html[data-theme="dark"] .kp > section.kp-section:nth-of-type(even) { background: color-mix(in srgb, var(--butter) 50%, var(--kp-page)); }
+html[data-theme="dark"] .kp > section.kp-section:nth-of-type(3n) { background: color-mix(in srgb, var(--rose) 50%, var(--kp-page)); }
+.kp .dossier-card:nth-child(4n+1) { border-top-color: var(--kp-c1); }
+.kp .dossier-card:nth-child(4n+2) { border-top-color: var(--kp-c9); }
+.kp .dossier-card:nth-child(4n+3) { border-top-color: var(--kp-c7); }
+.kp .dossier-card:nth-child(4n) { border-top-color: var(--kp-c4); }
+.kp .method-list li:nth-child(4n+1) { border-left-color: var(--kp-c1); }
+.kp .method-list li:nth-child(4n+2) { border-left-color: var(--kp-c9); }
+.kp .method-list li:nth-child(4n+3) { border-left-color: var(--kp-c7); }
+.kp .method-list li:nth-child(4n) { border-left-color: var(--kp-c4); }
+.kp .kp-btn, .cv-download .kp-btn { border-color: var(--spark); background: var(--spark); color: var(--on-spark); }
+.kp .kp-btn:hover, .cv-download .kp-btn:hover { border-color: var(--spark-hover); background: var(--spark-hover); color: var(--on-spark); }
+html[data-theme="dark"] .page__footer-follow .social-icons .site-search-footer a { color: var(--field-deep); }
+
+/* The networks' own blues give way too: their icons and names still say which is which */
+.social-icons :is(.fa-bluesky, .fa-facebook, .fa-linkedin, .fa-mastodon, .fa-twitter, .fa-instagram, .fa-kaggle, .fa-vimeo, .fa-behance, .fa-foursquare, .fa-tumblr, .fa-vine, .fa-xing) { color: var(--kp-link); }
+.kp .gallery-share__button:not(.gallery-share__button--primary) > i { color: var(--kp-link); }
+.btn:is(.btn--bluesky, .btn--facebook, .btn--linkedin, .btn--mastodon, .btn--twitter, .btn--x) { background-color: var(--spark); }
+.btn:is(.btn--bluesky, .btn--facebook, .btn--linkedin, .btn--mastodon, .btn--twitter, .btn--x):hover { background-color: var(--spark-hover); }
+
+/* Notes, small hints and program code */
+.notice, .notice--primary { box-shadow: 0 1px 1px color-mix(in srgb, var(--kp-muted) 25%, transparent); }
+.notice--info { box-shadow: 0 1px 1px color-mix(in srgb, var(--kp-link) 25%, transparent); }
+:is(.notice, .notice--primary, .notice--info) a, .help-block, .help-inline { color: var(--kp-link); }
+.btn--info { background-color: var(--spark); }
+.highlight :is(.c, .cm, .c1, .sb, .err, .g, .l, .n, .p, .ge, .go, .gp, .gs, .gt, .ld, .na, .nl, .nn, .nx, .py, .w, .sd, .sh) { color: var(--kp-muted); }
+.highlight :is(.kd, .kr, .nc, .nd, .nf, .nt, .nv, .bp, .vc, .vg, .vi) { color: var(--kp-c1); }
+.highlight :is(.gd, .m, .s, .mf, .mh, .mi, .mo, .sc, .s2, .si, .sx, .s1, .ss, .il) { color: var(--kp-c9); }
+
+/* Phones: on every page the menu button stands beside "Home" and the sun, not on top of them */
+.greedy-nav :is(.visible-links > li, button) { background: transparent; }
+.greedy-nav button:not(.hidden) ~ .visible-links { margin-right: 3.25rem; }

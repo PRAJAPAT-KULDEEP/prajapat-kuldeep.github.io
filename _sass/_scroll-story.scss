@@ -1,0 +1,122 @@
+/* ==========================================================================
+   RESEARCH PAGE: THE SCROLL STORY, ATTOSECOND STREAKING IN FOUR SCENES
+   Markup: _includes/scroll-story.html   Movement: assets/js/scroll-story.js
+   To take the story out, delete its include line in _pages/research.md.
+
+   Two forms. The still one, four panels with a picture each, is for visitors
+   without scripts, with "reduce motion" on, on very low screens, and on paper.
+   Everybody else gets the moving one: the stage stays in place for four
+   screens of scrolling, and the scroll position moves the drawing.
+   ========================================================================== */
+#main .kp.research-page .story {
+  /* --- Both forms --- */
+  .story__title { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .story__scenes { margin: 0; padding: 0; list-style: none; }
+  .story__scene { margin: 0; padding: 0; background: var(--scene); color: var(--on-field); }
+  .story__scene:nth-child(1) { --scene: var(--sage); }
+  .story__scene:nth-child(2) { --scene: var(--butter); }
+  .story__scene:nth-child(3) { --scene: var(--rose); }
+  .story__scene:nth-child(4) { --scene: var(--kp-paper); }
+  .story__no { display: block; color: var(--field-label); font-family: var(--serif); font-size: 4.75rem; font-weight: 300; letter-spacing: -.03em; line-height: 1; font-variant-numeric: lining-nums; }
+  .story__scene h3 { margin: .5rem 0 0; font-size: 2rem; font-weight: 300; letter-spacing: -.02em; line-height: 1.06; }
+  .story__scene p { margin: .75rem 0 0; font-size: 1.1875rem; line-height: 1.4; text-wrap: balance; }
+  .story__more { color: var(--kp-link); font-weight: 600; white-space: nowrap; }
+
+  /* --- The still form --- */
+  & { position: relative; display: block; margin: 0; padding: 0; border: 0; background: var(--kp-paper); }
+  .story__scenes { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .story__scene { display: grid; grid-template-rows: auto auto auto 1fr; align-content: start; padding: 2rem var(--res-gutter) 1.5rem; }
+  .story__still { display: block; align-self: end; justify-self: center; width: min(100%, 24rem); height: auto; margin: 1rem 0 0; border: 0; border-radius: 0; box-shadow: none; }
+  :is(.story__art, .story__bars) { display: none; }
+}
+html[data-theme="dark"] #main .kp.research-page .story .story__still { background: var(--still-ground); } /* the still pictures are drawn for the light theme */
+@media (min-width: 48rem) {
+  #main .kp.research-page .story .story__scenes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 80rem) {
+  #main .kp.research-page .story {
+    .story__scenes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .story__scene { padding: 3rem 1.75rem 2rem; }
+  }
+}
+
+/* --- The moving form ------------------------------------------------------- */
+@supports (height: 100svh) and (width: 1cqw) {
+  @media screen and (prefers-reduced-motion: no-preference) and (min-height: 30rem) {
+    .js #main .kp.research-page .story:not(.is-still) {
+      --head: 4rem; /* the header stays in place above the stage; the script measures it */
+      --edge: var(--res-gutter);
+      & { height: calc(100svh - var(--head) + 340svh); background: var(--scene); color: var(--on-field); transition: background-color .5s ease-out; }
+      &[data-at="1"] { --scene: var(--sage); }
+      &[data-at="2"] { --scene: var(--butter); }
+      &[data-at="3"] { --scene: var(--rose); }
+      &[data-at="4"] { --scene: var(--kp-paper); }
+
+      .story__stage { position: sticky; top: var(--head); height: calc(100svh - var(--head)); overflow: clip; }
+      .story__scenes { position: absolute; z-index: 1; inset: 0; display: block; pointer-events: none; }
+      .story__scene { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 1.25rem var(--edge) 4rem; background: none; opacity: 0; transform: translateY(1rem); transition: opacity .35s ease-out, transform .35s ease-out; } /* faded out, but still there for screen readers */
+      .story__no { font-size: clamp(3rem, 9.4svh, 4.75rem); }
+      .story__scene h3 { min-height: 2.12em; margin-top: .4rem; font-size: clamp(1.875rem, min(11.4vw, 5.6svh), 2.75rem); }
+      .story__scene p { margin-top: auto; font-size: clamp(1.0625rem, min(5.2vw, 2.7svh), 1.3125rem); }
+      &[data-at="4"] .story__more { pointer-events: auto; }
+      .story__still { display: none; }
+      &[data-at="1"] .story__scene:nth-child(1),
+      &[data-at="2"] .story__scene:nth-child(2),
+      &[data-at="3"] .story__scene:nth-child(3),
+      &[data-at="4"] .story__scene:nth-child(4) { opacity: 1; transform: none; transition: opacity .45s .12s ease-out, transform .45s .12s ease-out; }
+
+      /* The drawing: the cage on a canvas as large as the stage, the trace in the space between the words */
+      .story__art { position: absolute; inset: 0; display: block; }
+      .story__cage { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .4s ease-out; }
+      .story__trace { container-type: size; --fig-field: var(--kp-paper); --fig-text: var(--on-field); --fig-mark: var(--on-field); position: absolute; inset: clamp(9.5rem, 24svh, 12rem) 0 clamp(7.25rem, 17svh, 8.5rem); color: var(--fig-text); font-size: .875rem; line-height: 1.2; opacity: 0; transition: opacity .4s ease-out; }
+      .story__trace canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+      &.is-drawn:is([data-at="1"], [data-at="2"]) .story__cage { opacity: 1; }
+      &.has-trace:is([data-at="3"], [data-at="4"]) .story__trace { opacity: 1; }
+      .story__key { position: absolute; top: max(.75rem, calc(50% - 1.75 * min(12.35cqw, 20cqh - 12.8px, 125px) - 3.25rem)); right: var(--edge); left: var(--edge); display: flex; /* just above the surface, whose size streaking-figure.js sets in the same way */ flex-wrap: wrap; gap: .2rem 1.1rem; opacity: 0; transition: opacity .3s ease-out; }
+      .story__key span { display: flex; align-items: center; gap: .5rem; font-variant-numeric: lining-nums tabular-nums; }
+      .story__key span::before { flex: none; width: 1.25rem; height: 3px; border-radius: 2px; background: var(--fig-mark); content: ""; }
+      .story__key .story__later::before { height: 9px; background: linear-gradient(var(--trace-moved), var(--trace-moved)) center / 100% 3px no-repeat var(--heat-6); }
+      &[data-at="4"] .story__key { opacity: 1; }
+
+      /* If the 3D surface cannot be shown, its two scenes keep their still pictures */
+      &.no-trace .story__scene:nth-child(n + 3) .story__still { position: absolute; top: clamp(9.5rem, 24svh, 12rem); right: 0; left: 0; display: block; width: auto; max-width: 100%; height: calc(100% - clamp(9.5rem, 24svh, 12rem) - clamp(7.25rem, 17svh, 8.5rem)); margin: 0 auto; object-fit: contain; }
+
+      /* How far along: four lines that fill up */
+      .story__bars { position: absolute; z-index: 1; right: var(--edge); bottom: 1.75rem; left: var(--edge); display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+      .story__bars i { position: relative; height: 5px; overflow: hidden; background: color-mix(in srgb, var(--on-field) 17%, transparent); }
+      .story__bars i::before { position: absolute; inset: 0; background: var(--field-label); content: ""; transform: scaleX(var(--part, 0)); transform-origin: 0 50%; }
+    }
+  }
+  @media screen and (prefers-reduced-motion: no-preference) and (min-height: 30rem) and (min-width: 40rem) {   /* tablets */
+    .js #main .kp.research-page .story:not(.is-still) {
+      .story__no { font-size: clamp(4rem, 9.4svh, 6.5rem); }
+      .story__scene h3 { min-height: 0; font-size: clamp(2.5rem, 5.6svh, 4rem); }
+      .story__scene p { font-size: clamp(1.25rem, 2.3svh, 1.625rem); }
+      .story__trace { top: clamp(9.5rem, 24svh, 15rem); font-size: 1rem; }
+    }
+  }
+  @media screen and (prefers-reduced-motion: no-preference) and (min-height: 30rem) and (min-width: 60rem) {   /* words left, drawing right */
+    .js #main .kp.research-page .story:not(.is-still) {
+      --edge: var(--res-pad);
+      .story__scene { justify-content: center; padding: 1rem 0 6rem; padding-left: var(--edge); width: 46%; }
+      .story__no { font-size: clamp(5rem, 15svh, 8rem); }
+      .story__scene h3 { min-height: 0; margin-top: .75rem; font-size: clamp(2.5rem, min(4.6vw, 8svh), 4.25rem); }
+      .story__scene p { max-width: 24em; margin-top: 1.25rem; font-size: clamp(1.25rem, 1.6vw, 1.5rem); }
+      .story__trace { inset: 2rem calc(var(--edge) - 1rem) 3rem 46%; font-size: 1rem; }
+      .story__key { right: 0; left: 0; justify-content: center; }
+      .story__bars { right: auto; bottom: 2.75rem; width: min(24rem, 34vw); }
+      &.no-trace .story__scene:nth-child(n + 3) .story__still { top: 2rem; right: auto; left: 104%; height: calc(100% - 5rem); max-width: 100%; }
+    }
+  }
+}
+@media print {
+  #main .kp.research-page .story {
+    & { margin: 1.5rem 0; background: none; }
+    .story__scenes { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 1.5rem; }
+    .story__scene { padding: 1rem .5rem; background: none; color: inherit; break-inside: avoid; }
+    .story__no { font-size: 2.5rem; }
+    .story__scene h3 { font-size: 1.25rem; }
+    .story__scene p { font-size: .9375rem; }
+    .story__more { display: none; }
+  }
+}
